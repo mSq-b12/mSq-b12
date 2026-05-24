@@ -39,6 +39,12 @@ Sistemas autônomos que operam em cenários reais exigem fundações que não tr
 <td width="50%" valign="top">
 
 ### `// LÓGICA CORE & DADOS VETORIAIS`
+<div align="left">
+  <img src="https://img.shields.io/badge/Python-050806?style=for-the-badge&logo=python&logoColor=00FF41" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-050806?style=for-the-badge&logo=typescript&logoColor=00FF41" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Supabase-050806?style=for-the-badge&logo=supabase&logoColor=00FF41" alt="Supabase" />
+</div>
+<br/>
 A camada profunda. É aqui que o motor cognitivo dos sistemas respira, processa e guarda estado.
 - **Python (O Cérebro Computacional)**: Minha arma primária para processamento de matrizes de dados massivas. Construção de pipelines robustos, web scraping altamente agressivo capaz de burlar proteções anti-bot complexas, e orquestração de Modelos de Linguagem de Larga Escala (LLMs) operando de forma nativa e paralela no servidor, longe das interfaces superficiais.
 - **TypeScript**: O escudo de proteção arquitetural. Uso de tipagem estática hiper-rígida e validação via schemas (Zod) para garantir a segurança inquebrável dos contratos de dados transacionados entre os microsserviços. Zero margem para *Runtime Errors*.
@@ -48,6 +54,12 @@ A camada profunda. É aqui que o motor cognitivo dos sistemas respira, processa 
 <td width="50%" valign="top">
 
 ### `// INTERFACE, EDGE & DISTRIBUTION`
+<div align="left">
+  <img src="https://img.shields.io/badge/Next.js-050806?style=for-the-badge&logo=nextdotjs&logoColor=00FF41" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind-050806?style=for-the-badge&logo=tailwindcss&logoColor=00FF41" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vercel-050806?style=for-the-badge&logo=vercel&logoColor=00FF41" alt="Vercel" />
+</div>
+<br/>
 A camada visual. Onde os dados processados convergem e interagem com operadores humanos. O design deve refletir a mesma precisão cirúrgica do código por baixo.
 - **Next.js 15 (Ecossistema App Router)**: O auge do desenvolvimento web reativo. Uso agressivo de React Server Components para renderização híbrida server-first, garantindo segurança de código, SEO perfeito, e métricas de Core Web Vitals impecáveis. O servidor processa, o cliente apenas exibe.
 - **Tailwind CSS & Engenharia de UX**: Modelagem estética premium, orientada para a retenção do usuário. Estilo Vantablack, tipografia editorial fluída e espaçamentos microscópicos perfeitos. Uso de Glassmorphism e Motion Design de hardware para interfaces que não parecem apenas sites, mas sistemas interativos premium de Alta Fidelidade (Awwwards-Tier).
