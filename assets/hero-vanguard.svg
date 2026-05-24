@@ -45,16 +45,14 @@
   </text>
   <text x="50" y="265" class="title">MESQUITA</text>
 
-  <!-- Right Side Content Area (Aligned Right) -->
-  <g text-anchor="end">
-    <text x="800" y="160" class="meta accent">ROLES</text>
-    <text x="800" y="185" class="meta">SYSTEMS ARCHITECT</text>
-    <text x="800" y="205" class="meta">AI BUILDER</text>
-    <text x="800" y="225" class="meta">AUTOMATION ENGR</text>
+  <!-- Right Side Content Area -->
+  <text x="630" y="160" class="meta accent" font-weight="700">ROLES</text>
+  <text x="630" y="185" class="meta">SYSTEMS ARCHITECT</text>
+  <text x="630" y="205" class="meta">AI BUILDER</text>
+  <text x="630" y="225" class="meta">AUTOMATION ENGR</text>
 
-    <text x="800" y="265" class="meta accent">LOCATION</text>
-    <text x="800" y="290" class="meta">BRASIL</text>
-  </g>
+  <text x="630" y="265" class="meta accent" font-weight="700">LOCATION</text>
+  <text x="630" y="290" class="meta">BRASIL</text>
 
   <!-- Bottom Metadata -->
   <text x="50" y="340" class="desc">Engineered for precision. Built for scale.</text>
