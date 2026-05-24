@@ -12,14 +12,15 @@
 
 ## &nbsp;`§ 01 · O MANIFESTO`
 
-> *Software bom é invisível. Você só percebe quando para de existir aquela tarefa repetitiva.*
+> *Software bom é invisível. Você só percebe a sua existência no momento em que aquela tarefa repetitiva, que devorava horas da sua equipe, subitamente deixa de existir.*
 >
-> *Não construo wrappers do ChatGPT. Desenvolvo sistemas autônomos, agentes em paralelo e automações sistêmicas que transformam rotinas braçais em execução instantânea.*
+> *Eu não construo wrappers básicos de ChatGPT. Desenvolvo ecossistemas autônomos, frotas de agentes rodando em paralelo e engrenagens sistêmicas que transformam rotinas analógicas em pura execução em tempo real.*
 
 <br/>
 
-Toda empresa possui processos manuais que geram gargalos. Toda equipe tem uma rotina engessada.
-O meu ofício é o exato oposto do trabalho braçal. **Eu não documento o trabalho manual. Eu o automatizo.**
+Toda operação que escala encontra um teto de vidro invisível: **o processo manual**. Seja na coleta de dados, na orquestração de rotinas diárias ou na tomada de decisão em massa, o trabalho engessado drena a energia vital de qualquer negócio.
+
+O meu ofício é a antítese do trabalho braçal. Enquanto a maioria das empresas foca em documentar processos burocráticos para que humanos executem, o meu foco é arquitetar inteligência de máquina para que humanos jamais precisem tocar nesses processos novamente. **Eu não terceirizo a ineficiência. Eu a oblitero com código.**
 
 <br/>
 
@@ -31,24 +32,26 @@ O meu ofício é o exato oposto do trabalho braçal. **Eu não documento o traba
 
 ## &nbsp;`§ 02 · A ARQUITETURA`
 
-Construo infraestruturas **end-to-end**, focando na integração profunda da IA dentro de sistemas operacionais reais.
+Um sistema autônomo real exige fundações que não tremem sob carga pesada. Construo infraestruturas **end-to-end** modulares, seguras e com tolerância zero para lentidão. A integração da IA não é um anexo superficial; ela opera fundida ao núcleo do sistema operacional.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### `// LÓGICA & DADOS`
-- **Python**: Processamento massivo, orquestração de LLMs nativos.
-- **TypeScript**: Tipagem estática, segurança em larga escala.
-- **Supabase (PostgreSQL)**: Dados em tempo real, vetores (pgvector), RLS rígido.
+### `// ENGENHARIA DE DADOS & LÓGICA`
+A espinha dorsal onde os agentes vivem. Foco em processamento paralelo e armazenamento denso de contexto.
+- **Python (Backend Core)**: Processamento de dados massivo, web scraping agressivo e orquestração de LLMs nativos.
+- **TypeScript**: Tipagem estática rigorosa para garantir a segurança inquebrável dos contratos de dados.
+- **Supabase (PostgreSQL)**: Arquitetura em tempo real, pesquisa semântica por vetores (`pgvector`) e segurança em nível de linha (RLS).
 
 </td>
 <td width="50%" valign="top">
 
-### `// INTERFACE & DEPLOY`
-- **Next.js 15 (App Router)**: Frontends React server-first de altíssima fidelidade.
-- **Tailwind CSS**: Estética premium, Vantablack, Glassmorphism e Motion Design.
-- **Vercel**: Edge computing global.
+### `// INTERFACE, EDGE & DEPLOY`
+A camada visual onde humanos e máquinas interagem. O design deve ser tão implacável quanto o código por baixo.
+- **Next.js 15 (App Router)**: Frontends React server-first, garantindo segurança, carregamento instantâneo e renderização híbrida.
+- **Tailwind CSS & UX**: Estética premium baseada em Vantablack, tipografia editorial, Glassmorphism e Motion Design.
+- **Vercel & Cloudflare**: Distribuição de Edge computing global para latência zero e mitigação anti-DDoS.
 
 </td>
 </tr>
@@ -64,8 +67,11 @@ Construo infraestruturas **end-to-end**, focando na integração profunda da IA 
 
 ## &nbsp;`§ 03 · O MOTOR AUTÔNOMO`
 
-A evolução do software não é mais apenas sobre interfaces bonitas. É sobre **agência e inteligência em paralelo**.
-Utilizo o poder de múltiplos modelos coordenados e agentes especializados para rodar cadeias de tarefas complexas. Quando você fecha a aba do navegador, a minha máquina continua trabalhando por você.
+A evolução moderna da engenharia de software não é mais sobre quem constrói o painel de controle mais colorido. É sobre **agência, autonomia e raciocínio multi-thread**.
+
+Eu desenho e implemento frotas de inteligência artificial que conversam entre si. Um agente pesquisa, o segundo refina, o terceiro codifica e o quarto audita. Utilizo arquiteturas fechadas (Múltiplos Modelos Coordenados, RAG estruturado e Tool Use) para que as IAs possam agir diretamente nos bancos de dados, APIs externas e terminais de comando.
+
+O resultado? Quando você fecha a aba do navegador no fim do expediente, o motor que eu construí não para. A máquina continua executando cadeias complexas enquanto você dorme.
 
 <br/>
 
@@ -77,8 +83,8 @@ Utilizo o poder de múltiplos modelos coordenados e agentes especializados para 
 
 ## &nbsp;`§ 04 · PONTO DE CONTATO`
 
-Se você precisa de um sistema autônomo, desenhar agentes trabalhando em paralelo ou eliminar de uma vez por todas o trabalho burocrático da sua operação:
+Projetos genéricos morrem na gaveta. Se você possui uma operação que está sendo esmagada pelo peso da própria ineficiência, ou se você precisa construir sistemas autônomos para escalar sem inflar a equipe:
 
-🔗 <strong><a href="https://instagram.com/braian_omesquita" target="_blank" style="text-decoration: none;">Instagram @braian_omesquita</a></strong>
+🔗 <strong><a href="https://instagram.com/braian_omesquita" target="_blank" style="text-decoration: none;">Operacionalize através do Instagram @braian_omesquita</a></strong>
 
 
