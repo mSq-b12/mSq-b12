@@ -1,18 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 30" width="250" preserveAspectRatio="xMidYMid meet">
-  <defs>
-    <style><![CDATA[
-      @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
-      .status-text {
-        font-family: 'Share Tech Mono', monospace;
-        font-size: 14px;
-        fill: #00FF41;
-        letter-spacing: 1px;
-      }
-    ]]></style>
-  </defs>
-  <circle cx="15" cy="15" r="5" fill="#00FF41">
-    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 50" width="250">
+  <rect width="100%" height="100%" rx="4" fill="#080808" stroke="#00FF41" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="35" cy="25" r="6" fill="#00FF41">
+    <animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" repeatCount="indefinite" />
   </circle>
-  <text x="30" y="20" class="status-text">SYSTEM ONLINE</text>
+  <text x="65" y="30" font-family="monospace" font-size="14" fill="#00FF41" font-weight="bold" letter-spacing="2">SYSTEM ONLINE</text>
 </svg>

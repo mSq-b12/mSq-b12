@@ -1,17 +1,24 @@
-<img width="100%" src="assets/terminal-bar.svg" alt="Terminal" />
-<img width="100%" src="assets/banner.svg" alt="Braian mSq Mesquita - IA Builder" />
-
-<br/><br/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=24&duration=5500&pause=1400&color=00FF41&center=true&vCenter=true&width=920&height=80&lines=A+IA+n%C3%A3o+substitui+o+humano%2C+substitui+a+mediocridade.;Eu+construo+sistemas+aut%C3%B4nomos.+Do+script+ao+%C3%BAltimo+pixel." />
-</p>
-
-<br/><br/>
-
-<img width="100%" src="assets/line.svg" alt="Mindset" />
+<img width="100%" src="assets/hero.svg" alt="Braian mSq - Systems Architect" />
 
 <br/>
+
+<div align="center">
+
+<sub>` SYSTEMS ARCHITECT `&nbsp;&nbsp;`◆`&nbsp;&nbsp;` AI BUILDER `&nbsp;&nbsp;`◆`&nbsp;&nbsp;` AUTOMATION ENGINEER `</sub>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=24&duration=5500&pause=1400&color=00FF41&center=true&vCenter=true&width=920&height=80&lines=A+IA+n%C3%A3o+substitui+o+humano%2C+substitui+a+mediocridade.;Eu+construo+sistemas+aut%C3%B4nomos.+Do+script+ao+%C3%BAltimo+pixel." />
+
+</div>
+
+<br/>
+
+<img width="100%" src="assets/divider.svg" alt="Divider" />
+
+<br/>
+
+## &nbsp;`§ 01 · PRINCÍPIO`
 
 > *Não construo apenas wrappers do ChatGPT.*
 >
@@ -19,38 +26,18 @@
 >
 > *Software bom é invisível. Você só percebe quando para de existir aquela tarefa repetitiva.*
 
+<br/>
+
 Toda empresa tem processos manuais que geram gargalos. Toda equipe tem uma rotina engessada.
 O meu ofício é o oposto do trabalho braçal. **Eu não documento o trabalho manual. Eu o automatizo.**
 
-<br/><br/>
+<br/>
 
-<img width="100%" src="assets/line.svg" alt="Tech Stack" />
+<img width="100%" src="assets/divider.svg" alt="Divider" />
 
 <br/>
 
-Trabalho **end-to-end**, focando na integração profunda da IA dentro de sistemas operacionais reais.
-
-<br/>
-
-### `// LINGUAGENS & IA`
-![Python](https://img.shields.io/badge/Python-080808?style=for-the-badge&logo=python&logoColor=00FF41)
-![TypeScript](https://img.shields.io/badge/TypeScript-080808?style=for-the-badge&logo=typescript&logoColor=00FF41)
-![LangChain](https://img.shields.io/badge/LangChain-080808?style=for-the-badge&logo=chainlink&logoColor=00FF41)
-![OpenAI](https://img.shields.io/badge/OpenAI-080808?style=for-the-badge&logo=openai&logoColor=00FF41)
-
-<br/>
-
-### `// FRONTEND & BACKEND`
-![Next.js](https://img.shields.io/badge/Next.js-080808?style=for-the-badge&logo=next.js&logoColor=00FF41)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-080808?style=for-the-badge&logo=tailwindcss&logoColor=00FF41)
-![Supabase](https://img.shields.io/badge/Supabase-080808?style=for-the-badge&logo=supabase&logoColor=00FF41)
-![Vercel](https://img.shields.io/badge/Vercel-080808?style=for-the-badge&logo=vercel&logoColor=00FF41)
-
-<br/><br/>
-
-![Operation Status](assets/line.svg)
-
-<br/>
+## &nbsp;`§ 02 · OFÍCIO`
 
 <table>
 <tr>
@@ -58,8 +45,15 @@ Trabalho **end-to-end**, focando na integração profunda da IA dentro de sistem
 
 <br/>
 
-<h3><code>EM CONSTRUÇÃO</code></h3>
-Atualmente desenvolvendo arquiteturas focadas em eficiência operacional. Conectando LLMs através de APIs escaláveis, bancos de dados em tempo real (Supabase) e frontends hiper-otimizados (Next.js).
+Trabalho **end-to-end**, focando na integração profunda da IA dentro de sistemas operacionais reais.
+
+Conectando LLMs através de APIs escaláveis, bancos de dados em tempo real (Supabase) e frontends hiper-otimizados (Next.js).
+
+### `// STACK`
+![Python](https://img.shields.io/badge/Python-080808?style=for-the-badge&logo=python&logoColor=00FF41)
+![TypeScript](https://img.shields.io/badge/TypeScript-080808?style=for-the-badge&logo=typescript&logoColor=00FF41)
+![Next.js](https://img.shields.io/badge/Next.js-080808?style=for-the-badge&logo=next.js&logoColor=00FF41)
+![Supabase](https://img.shields.io/badge/Supabase-080808?style=for-the-badge&logo=supabase&logoColor=00FF41)
 
 <br/>
 
@@ -88,5 +82,5 @@ Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eli
 
 <br/>
 <p align="center">
-  <img width="100%" src="assets/footer.svg" alt="Session Exit" />
+  <img width="100%" src="assets/footer.svg" alt="Connection Terminated" />
 </p>
