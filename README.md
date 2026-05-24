@@ -1,4 +1,4 @@
-<img width="100%" src="https://raw.githubusercontent.com/mSq-b12/mSq-b12/main/assets/hero.svg" alt="Braian mSq Mesquita" />
+<img width="100%" src="https://raw.githubusercontent.com/mSq-b12/mSq-b12/main/assets/banner.svg" alt="Braian mSq Mesquita" />
 
 <br/>
 
@@ -16,7 +16,7 @@
 
 <br/>
 
-<img width="100%" height="4" src="https://raw.githubusercontent.com/mSq-b12/mSq-b12/main/assets/divider.svg" />
+<img width="100%" height="4" src="https://raw.githubusercontent.com/mSq-b12/mSq-b12/main/assets/line.svg" />
 
 <br/>
 
@@ -35,7 +35,7 @@ O meu ofício é o oposto do trabalho braçal. **Eu não documento o trabalho ma
 
 <br/>
 
-<img width="100%" height="4" src="https://raw.githubusercontent.com/mSq-b12/mSq-b12/main/assets/divider.svg" />
+<img width="100%" height="4" src="https://raw.githubusercontent.com/mSq-b12/mSq-b12/main/assets/line.svg" />
 
 <br/>
 
