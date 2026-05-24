@@ -8,15 +8,9 @@
       fill: #00FF41;
       letter-spacing: 1px;
     }
-    @keyframes pulse {
-      0% { opacity: 0.3; }
-      50% { opacity: 1; filter: drop-shadow(0 0 4px #00FF41); }
-      100% { opacity: 0.3; }
-    }
-    .led {
-      animation: pulse 2s infinite;
-    }
   </style>
-  <circle cx="15" cy="15" r="5" fill="#00FF41" class="led" />
+  <circle cx="15" cy="15" r="5" fill="#00FF41">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite" />
+  </circle>
   <text x="30" y="19" class="status-text">SYSTEM ONLINE</text>
 </svg>
