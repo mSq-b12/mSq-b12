@@ -1,4 +1,4 @@
-<img width="100%" src="https://raw.githubusercontent.com/mSq-b12/mSq-b12/main/assets/hero.svg" alt="Braian mSq - Systems Architect" />
+![Braian mSq - Systems Architect](assets/hero.svg)
 
 <br/>
 
@@ -14,7 +14,7 @@
 
 <br/>
 
-<img width="100%" src="https://raw.githubusercontent.com/mSq-b12/mSq-b12/main/assets/divider.svg" alt="Divider" />
+![Divider](assets/divider.svg)
 
 <br/>
 
@@ -33,7 +33,7 @@ O meu ofício é o oposto do trabalho braçal. **Eu não documento o trabalho ma
 
 <br/>
 
-<img width="100%" src="https://raw.githubusercontent.com/mSq-b12/mSq-b12/main/assets/divider.svg" alt="Divider" />
+![Divider](assets/divider.svg)
 
 <br/>
 
@@ -62,9 +62,7 @@ Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eli
 
 🔗 <strong><a href="https://instagram.com/mSq-b12" target="_blank" style="text-decoration: none;">Instagram @mSq</a></strong>  
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/mSq-b12/mSq-b12/main/assets/status.svg" alt="System Status" />
-</p>
+![System Status](assets/status.svg)
 
 <br/>
 <sub>*A MÁQUINA NÃO DORME. EU SIM, ÀS VEZES.*</sub>
@@ -81,6 +79,4 @@ Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eli
 </table>
 
 <br/>
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/mSq-b12/mSq-b12/main/assets/footer.svg" alt="Connection Terminated" />
-</p>
+![Connection Terminated](assets/footer.svg)
