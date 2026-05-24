@@ -1,0 +1,42 @@
+name: Vanguard Autonomous Worm (Snake)
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+    - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v3
+
+      - name: Generate Vanguard Snake SVG
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: mSq-b12
+          outputs: vanguard-worm.svg?color_snake=#00FF41&color_dots=#050806,#0a140f,#0d1f16,#00b32d,#00FF41
+
+      - name: Upload to Catbox & Auto-Patch README
+        run: |
+          # 1. Hospedar o vetor na Deep Web (Catbox) para burlar o CDN do GitHub
+          URL=$(curl -s -F "reqtype=fileupload" -F "fileToUpload=@vanguard-worm.svg" https://catbox.moe/user/api.php)
+          echo "Worm hospedado com sucesso: $URL"
+          
+          # 2. Injetar a URL na espinha dorsal do README
+          sed -i "s|<img src=\".*\" id=\"vanguard-worm\"|<img src=\"$URL\" id=\"vanguard-worm\"|g" README.md
+          
+          # 3. Commitar as modificações na própria estrutura
+          git config user.name "Vanguard Autonomous System"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore(auto): vanguard worm update via catbox cdn [skip ci]" || echo "No changes to commit"
+          git push
