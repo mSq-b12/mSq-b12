@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=22&duration=5000&pause=2000&color=00FF41&center=true&vCenter=true&width=850&height=60&lines=A+IA+n%C3%A3o+substitui+o+humano%2C+substitui+a+mediocridade.;Eu+construo+sistemas+aut%C3%B4nomos.+Do+script+ao+%C3%BAltimo+pixel." alt="Typing effect" />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=22&duration=5000&pause=2000&color=00FF41&center=true&vCenter=true&width=850&height=60&lines=A+IA+n%C3%A3o+substitui+o+humano%2C+substitui+a+mediocridade.;Arquitetura+de+IA+end-to-end.+O+trabalho+bra%C3%A7al+%C3%A9+um+erro+de+engenharia." alt="Typing effect" />
 </div>
 
 <div align="center">
