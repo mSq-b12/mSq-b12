@@ -5,6 +5,10 @@
 </div>
 
 <div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=22&duration=5000&pause=2000&color=00FF41&center=true&vCenter=true&width=850&height=60&lines=A+IA+n%C3%A3o+substitui+o+humano%2C+substitui+a+mediocridade.;Eu+construo+sistemas+aut%C3%B4nomos.+Do+script+ao+%C3%BAltimo+pixel." alt="Typing effect" />
+</div>
+
+<div align="center">
   <picture>
     <img src="https://files.catbox.moe/gdwr3v.svg" width="850" alt="Line Divider">
   </picture>
