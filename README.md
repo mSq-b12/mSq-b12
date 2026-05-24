@@ -1,4 +1,4 @@
-![Braian mSq - Systems Architect](assets/hero.svg)
+![Braian mSq - Systems Architect](assets/hero-banner.svg)
 
 <br/>
 
@@ -14,7 +14,7 @@
 
 <br/>
 
-![Divider](assets/divider.svg)
+![Divider](assets/line-divider.svg)
 
 <br/>
 
@@ -33,7 +33,7 @@ O meu ofício é o oposto do trabalho braçal. **Eu não documento o trabalho ma
 
 <br/>
 
-![Divider](assets/divider.svg)
+![Divider](assets/line-divider.svg)
 
 <br/>
 
@@ -62,7 +62,7 @@ Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eli
 
 🔗 <strong><a href="https://instagram.com/mSq-b12" target="_blank" style="text-decoration: none;">Instagram @mSq</a></strong>  
 
-![System Status](assets/status.svg)
+![System Status](assets/system-status.svg)
 
 <br/>
 <sub>*A MÁQUINA NÃO DORME. EU SIM, ÀS VEZES.*</sub>
@@ -79,4 +79,4 @@ Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eli
 </table>
 
 <br/>
-![Connection Terminated](assets/footer.svg)
+![Connection Terminated](assets/system-footer.svg)
