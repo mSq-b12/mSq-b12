@@ -105,4 +105,20 @@ Se você está na frente de uma operação que está sendo gradativamente esmaga
 
 🔗 <strong><a href="https://instagram.com/braian_omesquita" target="_blank" style="text-decoration: none;">Operacionalize as soluções através do Instagram @braian_omesquita</a></strong>
 
+<br/>
+
+<div align="center">
+  <picture>
+    <img src="https://files.catbox.moe/gdwr3v.svg" width="850" alt="Line Divider">
+  </picture>
+</div>
+
+## &nbsp;`§ 05 · INFRAESTRUTURA EM TEMPO REAL`
+
+<div align="center">
+  <picture>
+    <img src="https://files.catbox.moe/k7qg7m.svg" width="850" alt="Vanguard Core Matrix Scanner">
+  </picture>
+</div>
+
 
