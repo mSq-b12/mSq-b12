@@ -1,3 +1,4 @@
+![Terminal](assets/terminal-bar.svg)
 ![Braian mSq Mesquita - IA Builder](assets/banner.svg)
 
 <br/><br/>
@@ -67,6 +68,10 @@ Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eli
 
 🔗 <strong><a href="https://instagram.com/mSq-b12" target="_blank" style="text-decoration: none;">Instagram @mSq</a></strong>  
 
+<p align="left">
+  <img src="assets/status.svg" alt="System Status" />
+</p>
+
 <br/>
 <sub>*A MÁQUINA NÃO DORME. EU SIM, ÀS VEZES.*</sub>
 
@@ -80,3 +85,8 @@ Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eli
 </td>
 </tr>
 </table>
+
+<br/>
+<p align="center">
+  <img src="assets/footer.svg" alt="Session Exit" />
+</p>
