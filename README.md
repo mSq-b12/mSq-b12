@@ -66,7 +66,7 @@ Conectando LLMs através de APIs escaláveis, bancos de dados em tempo real (Sup
 <h3><code>CONTATO</code></h3>
 Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eliminar trabalho burocrático:
 
-🔗 <strong><a href="https://instagram.com/mSq-b12" target="_blank" style="text-decoration: none;">Instagram @mSq</a></strong>  
+🔗 <strong><a href="https://instagram.com/braian_omesquita" target="_blank" style="text-decoration: none;">Instagram @braian_omesquita</a></strong>  
 
 <br/>
 
