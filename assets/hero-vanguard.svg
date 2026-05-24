@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 400" width="850" height="400">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&amp;family=JetBrains+Mono:wght@300;400;700&amp;display=swap');
+      .title { font-family: 'Playfair Display', serif; font-size: 85px; font-weight: 600; letter-spacing: -0.02em; fill: #FFFFFF; }
+      .msq { font-family: 'Playfair Display', serif; font-size: 85px; font-weight: 600; font-style: italic; fill: #00FF41; }
+      .meta { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 400; letter-spacing: 0.35em; fill: #6B7280; }
+      .accent { fill: #00FF41; }
+      .desc { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 300; fill: #9CA3AF; letter-spacing: 0.05em; }
+    </style>
+    <radialGradient id="glowTopLeft" cx="20%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#050806" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowBottomRight" cx="80%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#050806" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Base Plate -->
+  <rect width="100%" height="100%" fill="#050806" />
+  <rect width="100%" height="100%" fill="url(#glowTopLeft)" />
+  <rect width="100%" height="100%" fill="url(#glowBottomRight)" />
+
+  <!-- Double Bezel Outer Shell -->
+  <rect x="20" y="20" width="810" height="360" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1" rx="12" />
+  <!-- Inner Core Frame -->
+  <rect x="28" y="28" width="794" height="344" fill="none" stroke="rgba(0,255,65,0.15)" stroke-width="1" stroke-dasharray="2 4" rx="8" />
+
+  <!-- Corner Brackets -->
+  <path d="M 40,40 L 50,40 M 40,40 L 40,50" stroke="#00FF41" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M 810,40 L 800,40 M 810,40 L 810,50" stroke="#00FF41" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M 40,360 L 50,360 M 40,360 L 40,350" stroke="#00FF41" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M 810,360 L 800,360 M 810,360 L 810,350" stroke="#00FF41" stroke-width="2" fill="none" opacity="0.6"/>
+
+  <!-- Top Metadata -->
+  <text x="50" y="70" class="meta">SYSTEM STATUS // <tspan class="accent">ONLINE</tspan></text>
+  <text x="800" y="70" class="meta" text-anchor="end">ID: VANGUARD-001</text>
+
+  <!-- Main Editorial Title -->
+  <g transform="translate(50, 190)">
+    <text x="0" y="0" class="title">BRAIAN</text>
+    <text x="360" y="0" class="msq">"mSq"</text>
+  </g>
+  <g transform="translate(50, 275)">
+    <text x="0" y="0" class="title">MESQUITA</text>
+  </g>
+
+  <!-- Right Side Content Area -->
+  <g transform="translate(580, 160)">
+    <text x="0" y="0" class="meta accent" font-weight="700">ROLES</text>
+    <text x="0" y="25" class="meta">SYSTEMS ARCHITECT</text>
+    <text x="0" y="45" class="meta">AI BUILDER</text>
+    <text x="0" y="65" class="meta">AUTOMATION ENGR</text>
+
+    <text x="0" y="105" class="meta accent" font-weight="700">LOCATION</text>
+    <text x="0" y="125" class="meta">BRASIL</text>
+  </g>
+
+  <!-- Bottom Metadata -->
+  <text x="50" y="340" class="desc">Engineered for precision. Built for scale.</text>
+  <text x="800" y="340" class="meta" text-anchor="end">EST. 2026</text>
+</svg>
