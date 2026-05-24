@@ -1,6 +1,6 @@
 <div align="center">
   <picture>
-    <img src="https://files.catbox.moe/975h7z.svg" width="800" alt="Braian (mSq) Mesquita - Systems Architect">
+    <img src="https://files.catbox.moe/p9e4mu.svg" width="800" alt="Braian &quot;mSq&quot; Mesquita - Systems Architect">
   </picture>
 </div>
 
