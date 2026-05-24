@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350">
   <rect width="1200" height="350" fill="#080808" />
 
@@ -9,11 +10,11 @@
 
   <!-- Content -->
   <g transform="translate(80, 160)">
-    <text y="0" font-family="system-ui, -apple-system, sans-serif" font-size="24px" fill="#A0A0A0">Não construo apenas <tspan fill="#00FF41" font-weight="bold">wrappers do ChatGPT</tspan>. Desenvolvo sistemas autônomos,</text>
-    <text y="40" font-family="system-ui, -apple-system, sans-serif" font-size="24px" fill="#A0A0A0">agentes em paralelo e automações que transformam dias de trabalho manual</text>
-    <text y="80" font-family="system-ui, -apple-system, sans-serif" font-size="24px" fill="#A0A0A0">em <tspan fill="#00FF41" font-weight="bold">segundos de execução</tspan>.</text>
+    <text y="0" font-family="system-ui, -apple-system, sans-serif" font-size="24px" fill="#A0A0A0">N&#195;o construo apenas <tspan fill="#00FF41" font-weight="bold">wrappers do ChatGPT</tspan>. Desenvolvo sistemas aut&#244;nomos,</text>
+    <text y="40" font-family="system-ui, -apple-system, sans-serif" font-size="24px" fill="#A0A0A0">agentes em paralelo e automa&#231;&#245;es que transformam dias de trabalho manual</text>
+    <text y="80" font-family="system-ui, -apple-system, sans-serif" font-size="24px" fill="#A0A0A0">em <tspan fill="#00FF41" font-weight="bold">segundos de execu&#231;&#227;o</tspan>.</text>
     
-    <text y="150" font-family="system-ui, -apple-system, sans-serif" font-size="24px" fill="#A0A0A0" font-style="italic">"Software bom é invisível. Você só percebe quando para de existir aquela tarefa que ninguém queria fazer."</text>
+    <text y="150" font-family="system-ui, -apple-system, sans-serif" font-size="24px" fill="#A0A0A0" font-style="italic">"Software bom &#233; invis&#237;vel. Voc&#234; s&#243; percebe quando para de existir aquela tarefa que ningu&#233;m queria fazer."</text>
   </g>
   
   <!-- Line Separator -->

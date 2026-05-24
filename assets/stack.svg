@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450">
   <rect width="1200" height="450" fill="#080808" />
 
@@ -10,63 +11,55 @@
   <!-- Grid Layout -->
   <g transform="translate(80, 120)">
     <!-- Row 1 -->
-    <!-- Python -->
     <g transform="translate(0, 0)">
       <rect width="250" height="120" fill="#0A0A0A" stroke="#1A1A1A" stroke-width="1" />
       <circle cx="60" cy="60" r="30" fill="#00FF41" opacity="0.1" />
       <text x="60" y="66" font-family="'Courier New', Courier, monospace" font-size="24px" font-weight="bold" fill="#00FF41" text-anchor="middle">PY</text>
-      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">`Python`</text>
+      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">Python</text>
     </g>
-    <!-- LangChain -->
     <g transform="translate(260, 0)">
       <rect width="250" height="120" fill="#0A0A0A" stroke="#1A1A1A" stroke-width="1" />
       <circle cx="60" cy="60" r="30" fill="#00FF41" opacity="0.1" />
       <text x="60" y="66" font-family="'Courier New', Courier, monospace" font-size="24px" font-weight="bold" fill="#00FF41" text-anchor="middle">LC</text>
-      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">`LangChain`</text>
+      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">LangChain</text>
     </g>
-    <!-- Next.js -->
     <g transform="translate(520, 0)">
       <rect width="250" height="120" fill="#0A0A0A" stroke="#1A1A1A" stroke-width="1" />
       <circle cx="60" cy="60" r="30" fill="#00FF41" opacity="0.1" />
       <text x="60" y="66" font-family="'Courier New', Courier, monospace" font-size="24px" font-weight="bold" fill="#00FF41" text-anchor="middle">NX</text>
-      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">`Next.js`</text>
+      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">Next.js</text>
     </g>
-    <!-- TypeScript -->
     <g transform="translate(780, 0)">
       <rect width="250" height="120" fill="#0A0A0A" stroke="#1A1A1A" stroke-width="1" />
       <circle cx="60" cy="60" r="30" fill="#00FF41" opacity="0.1" />
       <text x="60" y="66" font-family="'Courier New', Courier, monospace" font-size="24px" font-weight="bold" fill="#00FF41" text-anchor="middle">TS</text>
-      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">`TypeScript`</text>
+      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">TypeScript</text>
     </g>
 
     <!-- Row 2 -->
-    <!-- Supabase -->
     <g transform="translate(0, 130)">
       <rect width="250" height="120" fill="#0A0A0A" stroke="#1A1A1A" stroke-width="1" />
       <circle cx="60" cy="60" r="30" fill="#00FF41" opacity="0.1" />
       <text x="60" y="66" font-family="'Courier New', Courier, monospace" font-size="24px" font-weight="bold" fill="#00FF41" text-anchor="middle">SB</text>
-      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">`Supabase`</text>
+      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">Supabase</text>
     </g>
-    <!-- OpenAI -->
     <g transform="translate(260, 130)">
       <rect width="250" height="120" fill="#0A0A0A" stroke="#1A1A1A" stroke-width="1" />
       <circle cx="60" cy="60" r="30" fill="#00FF41" opacity="0.1" />
       <text x="60" y="66" font-family="'Courier New', Courier, monospace" font-size="24px" font-weight="bold" fill="#00FF41" text-anchor="middle">OA</text>
-      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">`OpenAI`</text>
+      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">OpenAI</text>
     </g>
-    <!-- Tailwind -->
     <g transform="translate(520, 130)">
       <rect width="250" height="120" fill="#0A0A0A" stroke="#1A1A1A" stroke-width="1" />
       <circle cx="60" cy="60" r="30" fill="#00FF41" opacity="0.1" />
       <text x="60" y="66" font-family="'Courier New', Courier, monospace" font-size="24px" font-weight="bold" fill="#00FF41" text-anchor="middle">TW</text>
-      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">`TailwindCSS`</text>
+      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">TailwindCSS</text>
     </g>
-    <!-- Vercel -->
     <g transform="translate(780, 130)">
       <rect width="250" height="120" fill="#0A0A0A" stroke="#1A1A1A" stroke-width="1" />
       <circle cx="60" cy="60" r="30" fill="#00FF41" opacity="0.1" />
       <text x="60" y="66" font-family="'Courier New', Courier, monospace" font-size="24px" font-weight="bold" fill="#00FF41" text-anchor="middle">VC</text>
-      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">`Vercel`</text>
+      <text x="120" y="65" font-family="'Courier New', Courier, monospace" font-size="18px" fill="#FFFFFF">Vercel</text>
     </g>
   </g>
   
