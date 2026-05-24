@@ -2,9 +2,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 400" width="850" height="400">
   <defs>
     <style>
-      .title { font-family: 'Georgia', 'Times New Roman', serif; font-size: 75px; font-weight: bold; letter-spacing: -0.02em; fill: #FFFFFF; }
-      .msq { font-family: 'Georgia', 'Times New Roman', serif; font-size: 75px; font-weight: bold; font-style: italic; fill: #00FF41; }
-      .meta { font-family: 'Courier New', 'Consolas', monospace; font-size: 13px; font-weight: bold; letter-spacing: 0.2em; fill: #6B7280; }
+      .title { font-family: 'Georgia', 'Times New Roman', serif; font-size: 60px; font-weight: bold; letter-spacing: -0.02em; fill: #FFFFFF; }
+      .msq { font-family: 'Georgia', 'Times New Roman', serif; font-size: 60px; font-weight: bold; font-style: italic; fill: #00FF41; }
+      .meta { font-family: 'Courier New', 'Consolas', monospace; font-size: 13px; font-weight: bold; letter-spacing: 0.15em; fill: #6B7280; }
       .accent { fill: #00FF41; }
       .desc { font-family: 'Courier New', 'Consolas', monospace; font-size: 14px; fill: #9CA3AF; letter-spacing: 0.05em; }
     </style>
@@ -39,25 +39,21 @@
   <text x="800" y="70" class="meta" text-anchor="end">ID: VANGUARD-001</text>
 
   <!-- Main Editorial Title -->
-  <g transform="translate(50, 190)">
-    <text x="0" y="0">
-      <tspan class="title">BRAIAN </tspan>
-      <tspan class="msq">"mSq"</tspan>
-    </text>
-  </g>
-  <g transform="translate(50, 275)">
-    <text x="0" y="0" class="title">MESQUITA</text>
-  </g>
+  <text x="50" y="200" xml:space="preserve">
+    <tspan class="title">BRAIAN </tspan>
+    <tspan class="msq">"mSq"</tspan>
+  </text>
+  <text x="50" y="275" class="title">MESQUITA</text>
 
-  <!-- Right Side Content Area -->
-  <g transform="translate(580, 160)">
-    <text x="0" y="0" class="meta accent" font-weight="700">ROLES</text>
-    <text x="0" y="25" class="meta">SYSTEMS ARCHITECT</text>
-    <text x="0" y="45" class="meta">AI BUILDER</text>
-    <text x="0" y="65" class="meta">AUTOMATION ENGR</text>
+  <!-- Right Side Content Area (Aligned Right) -->
+  <g text-anchor="end">
+    <text x="800" y="160" class="meta accent">ROLES</text>
+    <text x="800" y="185" class="meta">SYSTEMS ARCHITECT</text>
+    <text x="800" y="205" class="meta">AI BUILDER</text>
+    <text x="800" y="225" class="meta">AUTOMATION ENGR</text>
 
-    <text x="0" y="105" class="meta accent" font-weight="700">LOCATION</text>
-    <text x="0" y="125" class="meta">BRASIL</text>
+    <text x="800" y="265" class="meta accent">LOCATION</text>
+    <text x="800" y="290" class="meta">BRASIL</text>
   </g>
 
   <!-- Bottom Metadata -->
