@@ -82,7 +82,7 @@ Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eli
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=mSq-b12&show_icons=true&bg_color=080808&text_color=A0A0A0&title_color=00FF41&icon_color=00FF41&hide_border=true&locale=pt-br" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mSq-b12&theme=dark&background=080808&border=080808&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=A0A0A0&sideLabels=A0A0A0&dates=A0A0A0" />
 
 </td>
 </tr>
