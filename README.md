@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=40&duration=1&pause=100000&color=00FF41&center=true&vCenter=true&width=800&height=90&lines=Braian+mSq" />
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=400&size=16&duration=1&pause=100000&color=00FF41&center=true&vCenter=true&width=800&height=30&lines=SYSTEMS+ARCHITECT+%E2%97%86+AI+BUILDER+%E2%97%86+AUTOMATION+ENGINEER" />
+  <picture>
+    <img src="https://files.catbox.moe/uptcy5.svg" width="800" alt="Braian mSq - Systems Architect">
+  </picture>
 </div>
 
 <br/>
@@ -12,7 +12,11 @@
 
 <br/>
 
----
+<div align="center">
+  <picture>
+    <img src="https://files.catbox.moe/o27dzb.svg" width="800" alt="Line Divider">
+  </picture>
+</div>
 
 <br/>
 
@@ -31,7 +35,11 @@ O meu ofício é o oposto do trabalho braçal. **Eu não documento o trabalho ma
 
 <br/>
 
----
+<div align="center">
+  <picture>
+    <img src="https://files.catbox.moe/o27dzb.svg" width="800" alt="Line Divider">
+  </picture>
+</div>
 
 <br/>
 
@@ -60,7 +68,11 @@ Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eli
 
 🔗 <strong><a href="https://instagram.com/mSq-b12" target="_blank" style="text-decoration: none;">Instagram @mSq</a></strong>  
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-080808?style=for-the-badge&color=00FF41&logoColor=00FF41" />
+<br/>
+
+<picture>
+  <img src="https://files.catbox.moe/liy0hu.svg" width="250" alt="System Status">
+</picture>
 
 <br/>
 <sub>*A MÁQUINA NÃO DORME. EU SIM, ÀS VEZES.*</sub>
@@ -79,5 +91,7 @@ Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eli
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=400&size=14&duration=1&pause=100000&color=00FF41&center=true&vCenter=true&width=800&height=40&lines=%5B+CONNECTION+TERMINATED+%2F%2F+END+OF+TRANSMISSION+%5D" />
+  <picture>
+    <img src="https://files.catbox.moe/bhylim.svg" width="800" alt="System Footer">
+  </picture>
 </div>
