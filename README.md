@@ -1,4 +1,4 @@
-![Braian mSq Mesquita - IA Builder](assets/hero_banner.png)
+![Braian mSq Mesquita - IA Builder](assets/banner.svg)
 
 <br/><br/>
 
@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-![Mindset](assets/mindset_section.png)
+![Mindset](assets/line.svg)
 
 <br/>
 
@@ -23,7 +23,7 @@ O meu ofício é o oposto do trabalho braçal. **Eu não documento o trabalho ma
 
 <br/><br/>
 
-![Tech Stack](assets/tech_stack.png)
+![Tech Stack](assets/line.svg)
 
 <br/>
 
@@ -47,7 +47,7 @@ Trabalho **end-to-end**, focando na integração profunda da IA dentro de sistem
 
 <br/><br/>
 
-![Operation Status](assets/operation_status.png)
+![Operation Status](assets/line.svg)
 
 <br/>
 
