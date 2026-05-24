@@ -2,12 +2,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 400" width="850" height="400">
   <defs>
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&amp;family=JetBrains+Mono:wght@300;400;700&amp;display=swap');
-      .title { font-family: 'Playfair Display', serif; font-size: 85px; font-weight: 600; letter-spacing: -0.02em; fill: #FFFFFF; }
-      .msq { font-family: 'Playfair Display', serif; font-size: 85px; font-weight: 600; font-style: italic; fill: #00FF41; }
-      .meta { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 400; letter-spacing: 0.35em; fill: #6B7280; }
+      .title { font-family: 'Georgia', 'Times New Roman', serif; font-size: 75px; font-weight: bold; letter-spacing: -0.02em; fill: #FFFFFF; }
+      .msq { font-family: 'Georgia', 'Times New Roman', serif; font-size: 75px; font-weight: bold; font-style: italic; fill: #00FF41; }
+      .meta { font-family: 'Courier New', 'Consolas', monospace; font-size: 13px; font-weight: bold; letter-spacing: 0.2em; fill: #6B7280; }
       .accent { fill: #00FF41; }
-      .desc { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 300; fill: #9CA3AF; letter-spacing: 0.05em; }
+      .desc { font-family: 'Courier New', 'Consolas', monospace; font-size: 14px; fill: #9CA3AF; letter-spacing: 0.05em; }
     </style>
     <radialGradient id="glowTopLeft" cx="20%" cy="20%" r="50%">
       <stop offset="0%" stop-color="#00FF41" stop-opacity="0.15" />
@@ -41,8 +40,10 @@
 
   <!-- Main Editorial Title -->
   <g transform="translate(50, 190)">
-    <text x="0" y="0" class="title">BRAIAN</text>
-    <text x="360" y="0" class="msq">"mSq"</text>
+    <text x="0" y="0">
+      <tspan class="title">BRAIAN </tspan>
+      <tspan class="msq">"mSq"</tspan>
+    </text>
   </g>
   <g transform="translate(50, 275)">
     <text x="0" y="0" class="title">MESQUITA</text>

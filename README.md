@@ -1,6 +1,6 @@
 <div align="center">
   <picture>
-    <img src="https://files.catbox.moe/7wsd4w.svg" width="850" alt="Braian mSq Mesquita - Vanguard">
+    <img src="https://files.catbox.moe/kux1nu.svg" width="850" alt="Braian mSq Mesquita - Vanguard">
   </picture>
 </div>
 
