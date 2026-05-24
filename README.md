@@ -1,15 +1,15 @@
-![Terminal](assets/terminal-bar.svg)
-![Braian mSq Mesquita - IA Builder](assets/banner.svg)
+<img width="100%" src="assets/terminal-bar.svg" alt="Terminal" />
+<img width="100%" src="assets/banner.svg" alt="Braian mSq Mesquita - IA Builder" />
 
 <br/><br/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=600&size=24&duration=5500&pause=1400&color=00FF41&center=true&vCenter=true&width=920&height=80&lines=A+IA+n%C3%A3o+substitui+o+humano%2C+substitui+a+mediocridade.;Eu+construo+sistemas+aut%C3%B4nomos.+Do+script+ao+%C3%BAltimo+pixel." />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=24&duration=5500&pause=1400&color=00FF41&center=true&vCenter=true&width=920&height=80&lines=A+IA+n%C3%A3o+substitui+o+humano%2C+substitui+a+mediocridade.;Eu+construo+sistemas+aut%C3%B4nomos.+Do+script+ao+%C3%BAltimo+pixel." />
 </p>
 
 <br/><br/>
 
-![Mindset](assets/line.svg)
+<img width="100%" src="assets/line.svg" alt="Mindset" />
 
 <br/>
 
@@ -24,7 +24,7 @@ O meu ofício é o oposto do trabalho braçal. **Eu não documento o trabalho ma
 
 <br/><br/>
 
-![Tech Stack](assets/line.svg)
+<img width="100%" src="assets/line.svg" alt="Tech Stack" />
 
 <br/>
 
@@ -88,5 +88,5 @@ Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eli
 
 <br/>
 <p align="center">
-  <img src="assets/footer.svg" alt="Session Exit" />
+  <img width="100%" src="assets/footer.svg" alt="Session Exit" />
 </p>
