@@ -81,10 +81,4 @@ Se você precisa de um sistema autônomo, desenhar agentes trabalhando em parale
 
 🔗 <strong><a href="https://instagram.com/braian_omesquita" target="_blank" style="text-decoration: none;">Instagram @braian_omesquita</a></strong>
 
-<br/>
 
-<div align="center">
-  <picture>
-    <img src="https://files.catbox.moe/dummy.svg" id="vanguard-worm" width="850" alt="Vanguard Data-Worm">
-  </picture>
-</div>
