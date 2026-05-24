@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350">
+  <defs>
+    <style>
+      .bg { fill: #080808; }
+      .title-bg { fill: #111111; }
+      .text-heading {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 24px;
+        font-weight: bold;
+        fill: #FFFFFF;
+        letter-spacing: 2px;
+      }
+      .text-body {
+        font-family: system-ui, -apple-system, sans-serif;
+        font-size: 24px;
+        fill: #A0A0A0;
+        line-height: 1.6;
+      }
+      .highlight {
+        fill: #00FF41;
+        font-weight: bold;
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="350" class="bg" />
+
+  <!-- Section Title -->
+  <g transform="translate(80, 50)">
+    <rect x="0" y="-25" width="300" height="40" class="title-bg" rx="4" />
+    <text x="20" y="2" class="text-heading">// 01 • MINDSET</text>
+  </g>
+
+  <!-- Content -->
+  <g transform="translate(80, 160)">
+    <text y="0" class="text-body">Não construo apenas <tspan class="highlight">wrappers do ChatGPT</tspan>. Desenvolvo sistemas autônomos,</text>
+    <text y="40" class="text-body">agentes em paralelo e automações que transformam dias de trabalho manual</text>
+    <text y="80" class="text-body">em <tspan class="highlight">segundos de execução</tspan>.</text>
+    
+    <text y="150" class="text-body" font-style="italic">"Software bom é invisível. Você só percebe quando para de existir aquela tarefa que ninguém queria fazer."</text>
+  </g>
+  
+  <!-- Line Separator -->
+  <line x1="80" y1="340" x2="1120" y2="340" stroke="#0A2010" stroke-width="2" />
+</svg>
