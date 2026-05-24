@@ -2,9 +2,9 @@
 
 <br/><br/>
 
-<div align="center">
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=600&size=24&duration=5500&pause=1400&color=00FF41&center=true&vCenter=true&width=920&height=80&lines=A+IA+n%C3%A3o+substitui+o+humano%2C+substitui+a+mediocridade.;Eu+construo+sistemas+aut%C3%B4nomos.+Do+script+ao+%C3%BAltimo+pixel." />
-</div>
+</p>
 
 <br/><br/>
 
@@ -57,15 +57,15 @@ Trabalho **end-to-end**, focando na integração profunda da IA dentro de sistem
 
 <br/>
 
-### `EM CONSTRUÇÃO`
+<h3><code>EM CONSTRUÇÃO</code></h3>
 Atualmente desenvolvendo arquiteturas focadas em eficiência operacional. Conectando LLMs através de APIs escaláveis, bancos de dados em tempo real (Supabase) e frontends hiper-otimizados (Next.js).
 
 <br/>
 
-### `CONTATO`
+<h3><code>CONTATO</code></h3>
 Se você precisa de um sistema autônomo, agentes trabalhando em paralelo ou eliminar trabalho burocrático:
 
-🔗 **[Instagram @mSq](https://instagram.com/)**  
+🔗 <strong><a href="https://instagram.com/mSq-b12" target="_blank" style="text-decoration: none;">Instagram @mSq</a></strong>  
 
 <br/>
 <sub>*A MÁQUINA NÃO DORME. EU SIM, ÀS VEZES.*</sub>
