@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><title>Estúdio visual mSq</title>
+<style>body{margin:0;background:#101321}canvas{display:block}</style>
+<canvas id="out" width="760" height="300"></canvas>
+<script src="/motion.js"></script>
+<script type="module">
+import * as THREE from '/three/three.module.js';
+const canvas=document.querySelector('#out'), ctx=canvas.getContext('2d',{willReadFrequently:true});
+const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(760,300);renderer.setPixelRatio(1);
+renderer.setClearColor(0x000000,0);
+const scene=new THREE.Scene(), camera=new THREE.OrthographicCamera(-5.7,5.7,2.25,-2.25,.1,50);
+camera.position.z=9;
+scene.add(new THREE.AmbientLight(0xabbfff,1.1));
+for(const [color,intensity,x,y,z] of [[0xffce8a,4,3,4,5],[0x6f82ff,3,-4,1,3],[0x53ffe0,2,2,-3,2]]){
+ const light=new THREE.DirectionalLight(color,intensity);light.position.set(x,y,z);scene.add(light);
+}
+const hero=new THREE.Group();hero.position.set(2.55,.05,0);scene.add(hero);
+const knot=new THREE.Mesh(new THREE.TorusKnotGeometry(.94,.25,240,32,2,3),
+ new THREE.MeshStandardMaterial({color:0xe8bb76,metalness:.72,roughness:.24}));
+hero.add(knot);
+const wire=new THREE.Mesh(new THREE.TorusKnotGeometry(.94,.263,180,12,2,3),
+ new THREE.MeshBasicMaterial({color:0x9fffe3,wireframe:true,transparent:true,opacity:.055}));
+hero.add(wire);
+const orbit=new THREE.Group();orbit.position.copy(hero.position);scene.add(orbit);
+for(let i=0;i<2;i++){
+ const ring=new THREE.Mesh(new THREE.TorusGeometry(1.67+i*.12,.009,6,160),
+  new THREE.MeshBasicMaterial({color:i?0x64cfc9:0xb99662,transparent:true,opacity:.65}));
+ ring.rotation.set(1.13+i*.3,.15+i*.6,i*.6);orbit.add(ring);
+}
+const satellites=[];
+for(let i=0;i<3;i++){
+ const m=new THREE.Mesh(new THREE.SphereGeometry(.047+i*.012,16,12),
+ new THREE.MeshStandardMaterial({color:i?0x85e6dc:0xffd192,emissive:i?0x124c48:0x55300d}));
+ scene.add(m);satellites.push(m);
+}
+
+const layers=new THREE.Group();layers.position.set(2.55,-.1,0);scene.add(layers);
+const layerMeshes=[];
+const layerColors=[0x71decf,0x8baeff,0xa995ff,0xe8b97e];
+for(let i=0;i<4;i++){
+ const group=new THREE.Group();
+ const geom=new THREE.BoxGeometry(2.5,.09,1.7);
+ const slab=new THREE.Mesh(geom,new THREE.MeshStandardMaterial({color:layerColors[i],metalness:.5,roughness:.25,transparent:true,opacity:.8}));
+ group.add(slab);
+ const edge=new THREE.LineSegments(new THREE.EdgesGeometry(geom),new THREE.LineBasicMaterial({color:layerColors[i]}));group.add(edge);
+ for(let j=-2;j<=2;j++){
+  const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(j*.4,.055,-.8),new THREE.Vector3(j*.4,.055,.8)]),
+   new THREE.LineBasicMaterial({color:0xdce7ff,transparent:true,opacity:.36}));group.add(line);
+ }
+ layers.add(group);layerMeshes.push(group);
+}
+const ease=Motion.cubicBezier(.22,1,.36,1);
+
+function background(mode){
+ const g=ctx.createLinearGradient(0,0,760,300);
+ g.addColorStop(0,'#101521');g.addColorStop(.55,'#1b2138');g.addColorStop(1,'#182c35');
+ ctx.fillStyle=g;ctx.fillRect(0,0,760,300);
+ ctx.strokeStyle='rgba(142,167,222,.10)';ctx.lineWidth=1;
+ for(let x=0;x<760;x+=22){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,300);ctx.stroke()}
+ for(let y=0;y<300;y+=22){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(760,y);ctx.stroke()}
+ ctx.fillStyle='#81e5cf';ctx.fillRect(0,0,760,3);
+}
+function label(s,x,y,color='#a3b4d4'){ctx.font='bold 10px Consolas,monospace';ctx.fillStyle=color;ctx.fillText(s,x,y)}
+function renderFrame(t,mode){
+ background(mode);
+ layers.visible=mode==='camadas';
+ if(mode==='hero'){
+  const a=t*Math.PI*2;
+  hero.visible=orbit.visible=true;satellites.forEach(s=>s.visible=true);
+  hero.rotation.set(.35+Math.sin(a)*.23,a,.16+Math.cos(a)*.18);
+  orbit.rotation.set(Math.sin(a)*.12,a*.0,Math.sin(a)*.12);
+  satellites.forEach((s,i)=>{let q=a*(i%2?1:-1)+i*2.1;s.position.set(2.55+Math.cos(q)*1.72,Math.sin(q)*.75,Math.sin(q)*1.15)});
+  renderer.render(scene,camera);ctx.drawImage(renderer.domElement,0,0);
+  label('MSQ / ESTÚDIO DE ENGENHARIA',30,35,'#81e5cf');
+  ctx.fillStyle='#f4f5ff';ctx.font='bold 55px Arial,sans-serif';ctx.fillText('Braian',27,103);
+  const ink=ctx.createLinearGradient(30,0,315,0);ink.addColorStop(0,'#86e8dc');ink.addColorStop(1,'#a995ff');
+  ctx.fillStyle=ink;ctx.fillText('Mesquita',27,157);
+  ctx.fillStyle='#d6dff2';ctx.font='17px Arial,sans-serif';ctx.fillText('Software · agentes · produtos digitais',30,195);
+  label('SALVADOR / BRASIL',30,227);
+  label('01 / NÚCLEO EM ROTAÇÃO',520,27);
+  ctx.fillStyle='#6b799b';ctx.fillRect(30,251,700,1);
+  label('PESQUISA  /  IMPLEMENTAÇÃO  /  VERIFICAÇÃO',30,277);
+ }else if(mode==='camadas'){
+  hero.visible=orbit.visible=false;satellites.forEach(s=>s.visible=false);
+  const phase=ease((1-Math.cos(t*Math.PI*2))/2);
+  layers.rotation.set(.48+Math.sin(t*Math.PI*2)*.12,-.55+Math.sin(t*Math.PI*2)*.20,-.06);
+  layerMeshes.forEach((g,i)=>{g.position.y=(i-1.5)*(.35+phase*.39);g.rotation.y=(i-1.5)*phase*.07});
+  renderer.render(scene,camera);ctx.drawImage(renderer.domElement,0,0);
+  label('MSQ / ARQUITETURA EM CAMADAS',30,35,'#81e5cf');
+  ctx.fillStyle='#f4f5ff';ctx.font='bold 37px Arial';ctx.fillText('Da ideia à entrega',28,91);
+  ['Conhecimento com procedência','Exploração de alternativas','Coordenação de agentes','Verificação da entrega'].forEach((v,i)=>{
+   ctx.fillStyle=['#71decf','#8baeff','#a995ff','#e8b97e'][i];ctx.fillRect(30,119+i*28,8,8);
+   ctx.font='17px Arial';ctx.fillStyle='#d6dff2';ctx.fillText(v,48,128+i*28)
+  });
+  label('VISÃO CONCEITUAL / MSQ INTELLIGENCE',30,276);
+ }else{
+  hero.visible=orbit.visible=false;satellites.forEach(s=>s.visible=false);
+  renderer.render(scene,camera);
+  label('MSQ / FLUXO DE TRABALHO',30,32,'#81e5cf');
+  const names=['Conhecimento','Exploração','Orquestração','Verificação'];
+  const colors=['#7de1cd','#a99aff','#8cbaff','#eac18c'];
+  const xs=[92,284,476,668],y=145;
+  ctx.strokeStyle='#647598';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(xs[0],y);ctx.lineTo(xs[3],y);ctx.stroke();
+  let progress=t*4,idx=Math.min(3,Math.floor(progress)),frac=progress%1;
+  let px=xs[idx]+(xs[Math.min(3,idx+1)]-xs[idx])*frac;
+  ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(px,y,5,0,Math.PI*2);ctx.fill();
+  xs.forEach((x,i)=>{
+   ctx.fillStyle='#20283d';ctx.strokeStyle=colors[i];ctx.lineWidth=2;
+   ctx.beginPath();ctx.arc(x,y,31,0,Math.PI*2);ctx.fill();ctx.stroke();
+   ctx.beginPath();ctx.arc(x,y,18+Math.sin(t*Math.PI*2+i)*3,0,Math.PI*2);ctx.stroke();
+   ctx.fillStyle=colors[i];ctx.font='bold 14px Arial';ctx.textAlign='center';ctx.fillText(names[i],x,207);ctx.textAlign='left';
+  });
+  label('CICLO ILUSTRATIVO / COMPONENTES DO MSQ INTELLIGENCE',30,276);
+ }
+ return canvas.toDataURL('image/png');
+}
+window.renderFrame=renderFrame;window.getPixels=()=>{let d=ctx.getImageData(0,0,760,300).data;let s='';for(let i=0;i<d.length;i+=8192)s+=String.fromCharCode(...d.subarray(i,i+8192));return btoa(s)};
+renderFrame(0,'hero');window.ready=true;
+</script></html>
