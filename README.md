@@ -1,118 +1,90 @@
 <div align="center">
-  <img src="./assets/msq-3d.gif" width="100%" alt="Braian Mesquita — núcleo metálico 3D em rotação, renderizado em Three.js." />
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/msq-hero-estatico.svg" /><img src="./assets/msq-hero.svg" width="100%" alt="Braian Mesquita — estúdio de engenharia, com escultura vetorial em movimento." /></picture>
   <p><strong>Braian Mesquita · mSq</strong><br/>Engenharia de software, sistemas de agentes e experiências digitais.</p>
-  <p><a href="#projetos">Projetos</a> · <a href="#arquitetura">Arquitetura</a> · <a href="#linguagens">Linguagens</a> · <a href="#experiencia-visual">Experiência visual</a> · <a href="#contato">Contato</a></p>
+  <p><a href="#projetos">Projetos</a> · <a href="#linguagens-e-ferramentas">Linguagens</a> · <a href="#arquitetura">Arquitetura</a> · <a href="#oficina-visual">Oficina visual</a> · <a href="#contato">Contato</a></p>
 </div>
 
 ## O que construo
 
-Trabalho na passagem entre uma ideia, um sistema funcionando e uma experiência que alguém consegue usar. Gosto de investigar o problema, tornar as decisões rastreáveis e entregar interfaces que expressem o conteúdo com clareza.
+Meu trabalho conecta investigação, implementação e direção visual. Desenvolvo ferramentas para agentes de programação, organizo conhecimento reutilizável e estudo como interfaces e cenas 3D podem comunicar a estrutura de um produto.
 
-Hoje, meu foco está em ferramentas para agentes de programação, conhecimento reutilizável e experiências digitais com movimento. Estudo como combinar arquitetura, código e direção visual sem perder de vista o comportamento real do produto.
+Gosto de começar pelas entradas e saídas de um sistema, registrar as decisões que importam e verificar o comportamento entregue. Em experiências visuais, observo também a composição, a leitura, a resposta aos comandos e a adaptação a diferentes telas.
 
 ## Projetos
 
-### mSq Intelligence · em desenvolvimento local
+### mSq Intelligence
 
-Um sistema extensível de capacidades ao redor do Codex. A proposta é preservar conhecimento com procedência, explorar alternativas, planejar a colaboração entre agentes e verificar se a entrega corresponde ao pedido.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-intelligence-motion-estatico.svg" /><img src="./assets/project-intelligence-motion.svg" width="100%" alt="Camadas de circuitos 3D representam os componentes do mSq Intelligence." /></picture>
 
-<img src="./assets/msq-camadas.gif" width="100%" alt="Quatro camadas conceituais do mSq Intelligence se afastam e se aproximam em 3D." />
+Sistema local em desenvolvimento ao redor do Codex. Reúne conhecimento com procedência, exploração de alternativas, planejamento de delegações e verificação de entregas.
 
-- **Knowledge Engine** organiza registros locais com fontes e revisão para recuperar conhecimento relevante.
-- **Creative Engine** estrutura a comparação de abordagens em tarefas abertas.
-- **Agent Orchestrator** ajuda a planejar responsabilidades e detectar conflitos de arquivos.
-- **Delivery Verification** compara entregáveis e evidências com os requisitos.
-- **Evolution Engine** registra propostas e exige aprovação antes de aplicar mudanças.
+- **Knowledge Engine** registra fontes e evidências para recuperar conhecimento em tarefas posteriores.
+- **Creative Engine** organiza a comparação de abordagens em problemas abertos.
+- **Agent Orchestrator** ajuda a planejar responsabilidades e identificar conflitos de arquivos.
+- **Delivery Verification** confronta entregáveis e evidências com os requisitos.
+- **Evolution Engine** registra propostas e exige aprovação antes de aplicá-las.
 
-Os componentes apoiam o trabalho do agente. Os resultados dependem das instruções, das ferramentas e da execução observada. Os experimentos comparativos continuam em andamento.
-
-<img src="./assets/msq-fluxo.gif" width="100%" alt="Fluxo ilustrativo entre conhecimento, exploração, orquestração e verificação." />
+A avaliação dos componentes segue por experimentos locais. As camadas do card são uma representação conceitual do sistema.
 
 ### [Evidence-driven Engineering](https://github.com/mSq-b12/evidence-driven-engineering)
 
-Skill e plugin portátil para orientar agentes de programação. O fluxo começa pela leitura do contexto, passa pela investigação do comportamento e termina com verificações proporcionais ao que mudou.
+<a href="https://github.com/mSq-b12/evidence-driven-engineering"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-evidence-motion-estatico.svg" /><img src="./assets/project-evidence-motion.svg" width="100%" alt="Páginas curvas em perspectiva representam investigação e entrega verificável." /></picture></a>
 
-A documentação inclui instalação e uso em Codex. O [site do projeto](https://msq-b12.github.io/evidence-driven-engineering-site/) apresenta a proposta separadamente do repositório da skill.
+Skill e plugin portátil para agentes de programação. Orienta a leitura do contexto, a investigação do comportamento, a mudança de código e a verificação proporcional ao que foi alterado.
+
+A documentação do repositório traz instruções de instalação. O [site do projeto](https://msq-b12.github.io/evidence-driven-engineering-site/) apresenta a proposta em uma experiência separada.
 
 ### [Portfólio de Victor Mesquita](https://victor-mesquita-portfolio.vercel.app/)
 
-Projeto colaborativo de apresentação de design esportivo e audiovisual. A experiência reúne cases, mídia, navegação por seções e cenas 3D. O código combina Three.js para a cena, Motion para movimentos de interface e recursos produzidos em Blender.
+<a href="https://victor-mesquita-portfolio.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-victor-motion-estatico.svg" /><img src="./assets/project-victor-motion.svg" width="100%" alt="Lente de câmera em perspectiva representa o portfólio audiovisual." /></picture></a>
 
-[Visitar o portfólio do Victor ↗](https://victor-mesquita-portfolio.vercel.app/)
+Projeto colaborativo de apresentação de design esportivo e audiovisual. A experiência reúne cases, mídia, navegação por seções e cenas 3D. Three.js cuida da cena, Motion participa das transições e Blender fornece recursos editáveis para a composição.
+
+## Linguagens e ferramentas
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/msq-linguagens-estatico.svg" /><img src="./assets/msq-linguagens.svg" width="100%" alt="Faixa animada com JavaScript, TypeScript, HTML, CSS, Python, PowerShell, SQL, Node.js, Three.js, Blender e Motion." /></picture>
+
+[Ver a grade estática de tecnologias](./assets/msq-linguagens-estatico.svg)
+
+| Linguagem | Aplicação |
+| --- | --- |
+| **JavaScript** | Módulos locais, lógica de interface e cenas com Three.js. |
+| **TypeScript** | Contratos tipados e organização de interfaces em projetos que adotam tipagem estática. |
+| **HTML** | Estrutura semântica e conteúdo das experiências web. |
+| **CSS** | Composição responsiva, estados visuais e transições. |
+| **Python** | Scripts de geração de cenas no Blender. |
+| **PowerShell** | Utilitários e automação local no Windows. |
+| **SQL** | Consulta e persistência dos registros em SQLite. |
+
+Node.js executa as ferramentas JavaScript locais. Three.js fornece geometria, câmera e transformações 3D. Motion oferece curvas de interpolação e animação de estados. Blender permite editar malhas, materiais e iluminação. SQLite armazena registros locais, e esbuild empacota módulos no projeto do portfólio do Victor.
 
 ## Arquitetura
 
-### Da investigação à entrega
+### Investigação e entrega
 
-Em uma tarefa de engenharia, começo identificando entradas, saídas, restrições e pontos de falha. Depois separo responsabilidades, implemento a menor mudança que resolve o problema e verifico o caminho que o usuário percorre. Quando a tarefa envolve várias frentes, distribuo o trabalho por limites claros e integro os resultados.
+Uma tarefa começa pelo contrato esperado e pelo comportamento existente. A implementação separa responsabilidades, registra decisões relevantes e verifica o caminho que a pessoa percorre. Em trabalhos maiores, as responsabilidades podem ser distribuídas entre agentes com limites de escrita definidos.
 
-### Conhecimento e agentes
+### Conhecimento reutilizável
 
-No mSq Intelligence, um registro útil precisa de origem e evidência. A busca recupera registros para uma tarefa posterior. A coordenação ajuda a escolher especialistas e declarar arquivos de trabalho. A avaliação registra resultados para comparação ao longo do tempo.
+No mSq Intelligence, o registro inclui origem e evidência. A busca recupera conhecimento para tarefas futuras. A comparação de alternativas e a verificação de entregas ajudam a transformar esse contexto em decisões que podem ser revisadas.
 
-### Interfaces e movimento
+### Cena e interface
 
-Em uma experiência visual, a cena 3D cuida de geometria, câmera, luz e materiais. A camada de movimento conecta estados e orienta a atenção. A interface mantém conteúdo e navegação disponíveis quando o dispositivo pede movimento reduzido ou não oferece WebGL.
+A cena 3D organiza geometria, luz, câmera e materiais. O movimento conecta estados da interface e orienta a atenção. O conteúdo principal precisa continuar disponível em dispositivos com movimento reduzido ou sem WebGL.
 
-## Oficina visual e engenharia
+## Oficina visual
 
-### Blender · construção de recursos 3D
+A identidade deste perfil usa contornos tipográficos Space Grotesk e geometria vetorial projetada em perspectiva. O núcleo da abertura é uma faixa torcida. Os três projetos recebem composições próprias com camadas de circuito, páginas curvas e uma lente.
 
-Uma cena começa com geometria, escala e uma intenção de enquadramento. No fluxo de produção, Blender permite modelar, ajustar materiais, posicionar luzes e preparar a câmera. O recurso editável preserva as decisões de composição para revisões posteriores.
+Os modelos são calculados com vetores e transformações de Three.js. Motion define a curva de abertura das formas. O resultado é gravado em SVG com animação vetorial, preservando a nitidez em diferentes tamanhos.
 
-No portfólio do Victor, o arquivo `tools/media-transfer.blend` é a fonte do perfil usado na cena de encerramento. Neste repositório, escrevi um gerador procedural independente para o núcleo visual. Ele cria a malha, aplica um material metálico, posiciona a iluminação e configura a câmera. A geração do arquivo `.blend` ainda precisa ser executada em Blender.
-
-### Three.js · cena e imagem
-
-Three.js organiza a cena em objetos, câmera, luzes e materiais. No render deste perfil, uma geometria tubular se orienta no espaço enquanto pequenos elementos percorrem sua órbita. A câmera ortográfica mantém a leitura do nome e a iluminação muda a aparência do metal conforme a superfície gira.
-
-A segunda cena usa placas com contornos para representar componentes. A separação entre elas torna a estrutura legível. O texto e a composição permanecem em uma camada 2D para preservar a nitidez na imagem final.
-
-### Motion · ritmo e continuidade
-
-Motion oferece funções de interpolação e recursos de animação para conectar estados de interface. A cena em camadas deste perfil usa uma curva cúbica de Motion para distribuir a abertura das placas ao longo do ciclo. O movimento volta ao estado inicial para permitir repetição contínua.
-
-No portfólio do Victor, Motion participa das entradas e transições da interface. A navegação mantém o conteúdo utilizável com movimento reduzido e quando a cena 3D não está disponível.
-
-### Do código ao resultado
-
-O render deste perfil roda em Chromium, captura quadros da cena e os transforma em GIF. O README exibe esses arquivos prontos. Os scripts e a cena estão em [visual](./visual/README.md), com instruções para reproduzir o processo. Para uma imagem sem movimento, abra a [capa estática](./assets/msq-profile.svg).
-
-## Linguagens
-
-| Linguagem | Onde entra no trabalho |
-| --- | --- |
-| **JavaScript** | Ferramentas locais, módulos de agentes, lógica de interface e cenas com Three.js. |
-| **HTML** | Estrutura semântica, conteúdo e pontos de montagem das experiências web. |
-| **CSS** | Composição responsiva, estados visuais, tipografia e transições. |
-| **SQL** | Persistência e consulta de registros nos componentes que usam SQLite. |
-| **PowerShell** | Comandos e utilitários locais no ambiente Windows. |
-| **Python** | Scripts de geração de cenas no Blender. O exemplo deste perfil é opcional e requer Blender para execução. |
-| **Markdown** | Documentação de projetos, instruções de skills e registro de decisões. |
-
-## Ferramentas e ecossistema
-
-| Ferramenta | Papel |
-| --- | --- |
-| **Node.js** | Execução de scripts e ferramentas de desenvolvimento JavaScript. |
-| **Three.js** | Geometria, materiais, luzes, câmera e renderização das cenas deste perfil. |
-| **Motion** | Curvas de movimento e transições de interface. A cena em camadas usa uma curva de Motion. |
-| **Blender** | Edição e produção de recursos 3D. O portfólio do Victor inclui uma cena editável em Blender. O gerador deste perfil está em [visual/blender](./visual/blender/gerar_nucleo.py). |
-| **SQLite** | Armazenamento local de conhecimento no mSq Intelligence. |
-| **esbuild** | Ferramenta de empacotamento presente no projeto do portfólio do Victor. |
-| **Codex** | Ambiente de trabalho para skills, ferramentas e experimentos de coordenação de agentes. |
-
-## Experiência visual
-
-A abertura deste perfil é um render de 32 quadros de uma geometria procedural. A câmera ortográfica, as luzes coloridas e o material metálico definem o núcleo. As placas da seção de projetos representam componentes do sistema e se movem com uma curva de Motion.
-
-O GitHub exibe os GIFs já renderizados. A cena Three.js, a configuração de materiais e o código de geração estão em [visual](./visual/README.md). O script opcional para Blender está incluído como fonte editável e ainda requer validação em uma instalação do Blender.
+O GitHub exibe os SVGs como imagens. As cenas JavaScript e os scripts de Blender ficam no código-fonte, fora do README. A [oficina visual](./visual/README.md) documenta a geração e os créditos. O README oferece imagens estáticas quando o navegador reconhece a preferência por movimento reduzido.
 
 ## Skills e métodos
 
-- [**Evidence-driven Engineering**](https://github.com/mSq-b12/evidence-driven-engineering) — organiza investigação, alteração e verificação com evidências.
-- **Engineering Method** — método local para orientar leitura de contexto, implementação proporcional e verificação de comportamento.
-- **mSq Intelligence** — reúne experimentos locais de conhecimento, criação, coordenação e avaliação.
+- [**Evidence-driven Engineering**](https://github.com/mSq-b12/evidence-driven-engineering) — investigação, alteração e verificação com evidências.
+- **Engineering Method** — método local de leitura de contexto, implementação proporcional e verificação de comportamento.
+- **mSq Intelligence** — experimentos locais de conhecimento, criação, coordenação e avaliação.
 
 ## Contato
 

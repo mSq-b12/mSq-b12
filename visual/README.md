@@ -1,9 +1,27 @@
-# Renderização das animações
+# Oficina visual mSq
 
-Os GIFs do perfil são arquivos pré-renderizados. O GitHub não executa Three.js dentro do README. A cena é construída em Three.js e capturada em quadros por Chromium. O fluxo é uma animação 2D ilustrativa. A cena em camadas usa a curva cúbica de Motion para controlar a abertura das placas.
+Os SVGs do perfil são gerados localmente e contêm a geometria, os contornos tipográficos e as animações. Não dependem de JavaScript, serviços externos ou fontes instaladas para aparecer no GitHub.
 
-Para reproduzir com Node.js e Edge no Windows, entre nesta pasta, execute `npm install` e depois `npm run render`. Em outro navegador Chromium, defina `BROWSER_PATH` com o caminho do executável. Os GIFs são gravados em `../assets`.
+## Gerar os SVGs
 
-A cena, a iluminação, a câmera, os materiais e os movimentos estão em `scene.html`. O codificador GIF está em `render.cjs`.
+Com Node.js instalado, entre em `visual` e execute `npm install` e `npm run generate`. O gerador escreve os arquivos em `../assets`.
 
-`blender/gerar_nucleo.py` oferece uma cena procedural editável para Blender 4.x. Execute `blender -b -P blender/gerar_nucleo.py` a partir desta pasta para gerar o .blend ao lado do script. Esse caminho é opcional e não foi executado no ambiente de criação dos GIFs. Os GIFs publicados foram renderizados em Three.js e Motion.
+`generate.cjs` usa vetores e transformações de Three.js para projetar os modelos. Motion fornece a curva de interpolação. Os quadros de geometria são interpolados por animações SVG, e os logos percorrem uma faixa contínua.
+
+## Tipografia
+
+Os títulos usam Space Grotesk em contornos. No Windows, execute `./type-outlines.ps1` para reconstruir `type-outlines.json` a partir de `texts.json` e dos arquivos em `fonts`. O JSON gerado também está versionado para permitir a geração dos SVGs em outros sistemas.
+
+## Fontes e créditos
+
+- Space Grotesk vem do [projeto original](https://github.com/floriankarsten/space-grotesk). A licença OFL está em `licenses/SPACE-GROTESK-OFL.txt`.
+- Os logos vêm de [Devicon](https://github.com/devicons/devicon). A licença da coleção está em `licenses/DEVICON-LICENSE.txt`. As marcas pertencem aos respectivos titulares.
+- As formas, a composição e o código de geração foram criados para este perfil.
+
+## Blender
+
+`blender/gerar_nucleo.py` é um exemplo procedural independente para Blender 4.x. Execute `blender -b -P blender/gerar_nucleo.py` nesta pasta para gerar um arquivo editável. O script ainda não foi executado em Blender neste ambiente. Os SVGs publicados são gerados pelo fluxo Node.js descrito acima.
+
+## Movimento reduzido
+
+Os SVGs incluem uma apresentação estática quando a preferência de movimento reduzido é respeitada pelo navegador. A grade de logos também está disponível em `../assets/msq-linguagens-estatico.svg`.
