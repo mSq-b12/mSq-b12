@@ -1,7 +1,8 @@
 {
   "private": true,
   "scripts": {
-    "generate": "node generate.cjs"
+    "generate": "node generate.cjs",
+    "generate:sections": "node generate-sections.cjs"
   },
   "dependencies": {
     "three": "0.186.1",

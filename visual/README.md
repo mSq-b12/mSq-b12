@@ -25,3 +25,9 @@ Os títulos usam Space Grotesk em contornos. No Windows, execute `./type-outline
 ## Movimento reduzido
 
 Os SVGs incluem uma apresentação estática quando a preferência de movimento reduzido é respeitada pelo navegador. A grade de logos também está disponível em `../assets/msq-linguagens-estatico.svg`.
+
+## Animações das seções
+
+Para gerar apenas os novos SVGs das seções, execute `npm run generate:sections` dentro de `visual`. O gerador escreve somente arquivos com prefixo `secao-`.
+
+No Windows, os contornos podem ser reconstruídos com `./section-outlines.ps1` a partir de `section-texts.json`. Cada seção inclui uma versão estática para movimento reduzido.
