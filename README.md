@@ -3,10 +3,14 @@
 
   <p><strong>Braian Mesquita · mSq</strong><br/>Engenharia de software, sistemas de agentes e experiências digitais.</p>
 
-  <p><a href="#01-sobre-mim">Sobre mim</a> · <a href="#02-projetos-em-destaque">Projetos</a> · <a href="#03-linguagens-e-ferramentas">Tecnologias</a> · <a href="#04-como-trabalho">Método</a> · <a href="#08-contato">Contato</a></p>
+  <p><a href="#sobre-mim">Sobre mim</a> · <a href="#projetos-em-destaque">Projetos</a> · <a href="#linguagens-e-ferramentas">Tecnologias</a> · <a href="#como-trabalho">Método</a> · <a href="#contato">Contato</a></p>
 </div>
 
-## `01. SOBRE MIM`
+```text
+01 / PERFIL
+```
+
+## Sobre mim
 
 Transformo problemas de engenharia em ferramentas que podem ser usadas, verificadas e mantidas. Meu foco está em conectar a ideia ao comportamento que ela entrega para quem usa.
 
@@ -16,7 +20,11 @@ Se você está construindo uma ferramenta para agentes ou procurando uma forma m
 
 ---
 
-## `02. PROJETOS EM DESTAQUE`
+```text
+02 / PORTFÓLIO
+```
+
+## Projetos em destaque
 
 ### `02.1 · mSq Intelligence`
 
@@ -62,7 +70,11 @@ Three.js organiza as cenas, Motion participa dos movimentos da interface e Blend
 
 ---
 
-## `03. LINGUAGENS E FERRAMENTAS`
+```text
+03 / TECNOLOGIAS
+```
+
+## Linguagens e ferramentas
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/msq-linguagens-estatico.svg" /><img src="./assets/msq-linguagens.svg" width="100%" alt="Faixa animada com JavaScript, TypeScript, HTML, CSS, Python, PowerShell, SQL, Node.js, Three.js, Blender e Motion." /></picture>
 
@@ -92,7 +104,11 @@ A escolha da tecnologia depende do problema. Para interfaces, trabalho com estru
 
 ---
 
-## `04. COMO TRABALHO`
+```text
+04 / PROCESSO
+```
+
+## Como trabalho
 
 ### `01 · Investigar`
 
@@ -106,7 +122,11 @@ Organizo a solução em partes que possam evoluir juntas. Em interfaces, conside
 
 Confiro o caminho que a pessoa percorre e a evidência disponível para cada requisito. Quando há limites na verificação, registro o que permanece pendente para orientar a próxima decisão.
 
-## `05. OFICINA VISUAL`
+```text
+05 / LABORATÓRIO
+```
+
+## Oficina visual
 
 A identidade deste perfil combina tipografia Space Grotesk e modelos projetados em perspectiva. A abertura usa uma faixa torcida, enquanto os projetos recebem composições próprias com circuitos, páginas e uma lente.
 
@@ -114,7 +134,11 @@ Three.js participa do cálculo dos vetores e das transformações. Motion fornec
 
 O GitHub exibe os SVGs como imagens. A [oficina visual](./visual/README.md) reúne o código de geração, os créditos e as instruções para reproduzir os arquivos.
 
-## `06. SKILLS E MÉTODOS`
+```text
+06 / CAPACIDADES
+```
+
+## Skills e métodos
 
 - [**Evidence-driven Engineering**](https://github.com/mSq-b12/evidence-driven-engineering) orienta investigação, alteração e verificação com evidências.
 - **Engineering Method** é um método local para ler o contexto, dimensionar a implementação e verificar o comportamento.
@@ -122,7 +146,11 @@ O GitHub exibe os SVGs como imagens. A [oficina visual](./visual/README.md) reú
 
 ---
 
-## `07. ONDE POSSO CONTRIBUIR`
+```text
+07 / COLABORAÇÃO
+```
+
+## Onde posso contribuir
 
 - **Ferramentas para agentes** — estruturar skills e fluxos que orientem a investigação, a implementação e a verificação.
 - **Sistemas de conhecimento** — organizar registros com procedência e criar formas de recuperá-los quando forem úteis.
@@ -130,7 +158,11 @@ O GitHub exibe os SVGs como imagens. A [oficina visual](./visual/README.md) reú
 
 ---
 
-## `08. CONTATO`
+```text
+08 / CONEXÃO
+```
+
+## Contato
 
 Quer conversar sobre uma skill, um fluxo de agentes ou uma experiência digital? Envie uma mensagem pelo Instagram e conte o que você está construindo.
 
