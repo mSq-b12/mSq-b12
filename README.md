@@ -3,10 +3,10 @@
 
   <p><strong>Braian Mesquita · mSq</strong><br/>Engenharia de software, sistemas de agentes e experiências digitais.</p>
 
-  <p><a href="#sobre-mim">Sobre mim</a> · <a href="#projetos-em-destaque">Projetos</a> · <a href="#linguagens-e-ferramentas">Tecnologias</a> · <a href="#como-trabalho">Método</a> · <a href="#contato">Contato</a></p>
+  <p><a href="#01-sobre-mim">Sobre mim</a> · <a href="#02-projetos-em-destaque">Projetos</a> · <a href="#03-linguagens-e-ferramentas">Tecnologias</a> · <a href="#04-como-trabalho">Método</a> · <a href="#08-contato">Contato</a></p>
 </div>
 
-## Sobre mim
+## `01. SOBRE MIM`
 
 Transformo problemas de engenharia em ferramentas que podem ser usadas, verificadas e mantidas. Meu foco está em conectar a ideia ao comportamento que ela entrega para quem usa.
 
@@ -16,9 +16,9 @@ Se você está construindo uma ferramenta para agentes ou procurando uma forma m
 
 ---
 
-## Projetos em destaque
+## `02. PROJETOS EM DESTAQUE`
 
-### mSq Intelligence
+### `02.1 · mSq Intelligence`
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-intelligence-motion-estatico.svg" /><img src="./assets/project-intelligence-motion.svg" width="100%" alt="Camadas de circuitos 3D representam os componentes do mSq Intelligence." /></picture>
 
@@ -26,7 +26,7 @@ Se você está construindo uma ferramenta para agentes ou procurando uma forma m
 
 Decisões úteis podem se perder entre sessões. O mSq Intelligence explora como registrar conhecimento com procedência, recuperar esse contexto e coordenar etapas de trabalho que possam ser verificadas.
 
-#### Componentes
+#### `Componentes`
 
 - **Knowledge Engine** organiza registros com fontes e evidências para consultas futuras.
 - **Creative Engine** estrutura a exploração e a comparação de alternativas.
@@ -36,7 +36,7 @@ Decisões úteis podem se perder entre sessões. O mSq Intelligence explora como
 
 O projeto reúne esses componentes em experimentos locais. A avaliação acompanha o que cada fluxo entrega e onde ainda precisa melhorar.
 
-### [Evidence-driven Engineering](https://github.com/mSq-b12/evidence-driven-engineering)
+### [`02.2 · Evidence-driven Engineering`](https://github.com/mSq-b12/evidence-driven-engineering)
 
 <a href="https://github.com/mSq-b12/evidence-driven-engineering"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-evidence-motion-estatico.svg" /><img src="./assets/project-evidence-motion.svg" width="100%" alt="Páginas curvas em perspectiva representam investigação e entrega verificável." /></picture></a>
 
@@ -44,11 +44,11 @@ O projeto reúne esses componentes em experimentos locais. A avaliação acompan
 
 Uma alteração de código precisa chegar acompanhada de uma explicação do comportamento esperado e de evidências compatíveis com a mudança. O Evidence-driven Engineering orienta o agente a ler o contexto, investigar, implementar e verificar a entrega.
 
-#### Explore o projeto
+#### `Explore o projeto`
 
 O [repositório](https://github.com/mSq-b12/evidence-driven-engineering) reúne as instruções de instalação e uso. O [site do projeto](https://msq-b12.github.io/evidence-driven-engineering-site/) apresenta a proposta e o fluxo de trabalho.
 
-### [Portfólio de Victor Mesquita](https://victor-mesquita-portfolio.vercel.app/)
+### [`02.3 · Portfólio de Victor Mesquita`](https://victor-mesquita-portfolio.vercel.app/)
 
 <a href="https://victor-mesquita-portfolio.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-victor-motion-estatico.svg" /><img src="./assets/project-victor-motion.svg" width="100%" alt="Lente de câmera em perspectiva representa o portfólio audiovisual." /></picture></a>
 
@@ -62,13 +62,13 @@ Three.js organiza as cenas, Motion participa dos movimentos da interface e Blend
 
 ---
 
-## Linguagens e ferramentas
+## `03. LINGUAGENS E FERRAMENTAS`
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/msq-linguagens-estatico.svg" /><img src="./assets/msq-linguagens.svg" width="100%" alt="Faixa animada com JavaScript, TypeScript, HTML, CSS, Python, PowerShell, SQL, Node.js, Three.js, Blender e Motion." /></picture>
 
 A escolha da tecnologia depende do problema. Para interfaces, trabalho com estrutura, estilo e comportamento. Para ferramentas locais, uso módulos, persistência e scripts que deixam a execução rastreável.
 
-### Linguagens
+### `Linguagens`
 
 | Linguagem | Aplicação |
 | --- | --- |
@@ -80,7 +80,7 @@ A escolha da tecnologia depende do problema. Para interfaces, trabalho com estru
 | **PowerShell** | Utilitários e automação local no Windows. |
 | **SQL** | Consulta e persistência de registros em SQLite. |
 
-### Ferramentas de produção
+### `Ferramentas de produção`
 
 - **Node.js** executa as ferramentas JavaScript locais.
 - **Three.js** oferece geometria, câmera e transformações para cenas 3D.
@@ -92,21 +92,21 @@ A escolha da tecnologia depende do problema. Para interfaces, trabalho com estru
 
 ---
 
-## Como trabalho
+## `04. COMO TRABALHO`
 
-### 01 · Investigar
+### `01 · Investigar`
 
 Começo pelo comportamento esperado, pelas restrições e pelo estado real do projeto. Em tarefas maiores, separo responsabilidades e registro as decisões que precisam continuar compreensíveis depois.
 
-### 02 · Implementar
+### `02 · Implementar`
 
 Organizo a solução em partes que possam evoluir juntas. Em interfaces, considero a leitura, a resposta aos comandos e a adaptação a diferentes telas. Em ferramentas para agentes, explicito entradas, saídas e pontos de revisão.
 
-### 03 · Verificar
+### `03 · Verificar`
 
 Confiro o caminho que a pessoa percorre e a evidência disponível para cada requisito. Quando há limites na verificação, registro o que permanece pendente para orientar a próxima decisão.
 
-## Oficina visual
+## `05. OFICINA VISUAL`
 
 A identidade deste perfil combina tipografia Space Grotesk e modelos projetados em perspectiva. A abertura usa uma faixa torcida, enquanto os projetos recebem composições próprias com circuitos, páginas e uma lente.
 
@@ -114,7 +114,7 @@ Three.js participa do cálculo dos vetores e das transformações. Motion fornec
 
 O GitHub exibe os SVGs como imagens. A [oficina visual](./visual/README.md) reúne o código de geração, os créditos e as instruções para reproduzir os arquivos.
 
-## Skills e métodos
+## `06. SKILLS E MÉTODOS`
 
 - [**Evidence-driven Engineering**](https://github.com/mSq-b12/evidence-driven-engineering) orienta investigação, alteração e verificação com evidências.
 - **Engineering Method** é um método local para ler o contexto, dimensionar a implementação e verificar o comportamento.
@@ -122,7 +122,7 @@ O GitHub exibe os SVGs como imagens. A [oficina visual](./visual/README.md) reú
 
 ---
 
-## Onde posso contribuir
+## `07. ONDE POSSO CONTRIBUIR`
 
 - **Ferramentas para agentes** — estruturar skills e fluxos que orientem a investigação, a implementação e a verificação.
 - **Sistemas de conhecimento** — organizar registros com procedência e criar formas de recuperá-los quando forem úteis.
@@ -130,7 +130,7 @@ O GitHub exibe os SVGs como imagens. A [oficina visual](./visual/README.md) reú
 
 ---
 
-## Contato
+## `08. CONTATO`
 
 Quer conversar sobre uma skill, um fluxo de agentes ou uma experiência digital? Envie uma mensagem pelo Instagram e conte o que você está construindo.
 
