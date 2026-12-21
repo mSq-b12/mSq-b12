@@ -59,7 +59,7 @@ O projeto reúne esses componentes em experimentos locais. A avaliação acompan
 
 <br />
 
-### [`02.2 · Evidence-driven Engineering`](https://github.com/mSq-b12/evidence-driven-engineering)
+### `02.2 · Evidence-driven Engineering`
 
 <a href="https://github.com/mSq-b12/evidence-driven-engineering"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-evidence-motion-estatico.svg" /><img src="./assets/project-evidence-motion.svg" width="100%" alt="Páginas curvas em perspectiva representam investigação e entrega verificável." /></picture></a>
 
@@ -75,7 +75,7 @@ O [repositório](https://github.com/mSq-b12/evidence-driven-engineering) reúne 
 
 <br />
 
-### [`02.3 · Portfólio de Victor Mesquita`](https://victor-mesquita-portfolio.vercel.app/)
+### `02.3 · Portfólio de Victor Mesquita`
 
 <a href="https://victor-mesquita-portfolio.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-victor-motion-estatico.svg" /><img src="./assets/project-victor-motion.svg" width="100%" alt="Lente de câmera em perspectiva representa o portfólio audiovisual." /></picture></a>
 
