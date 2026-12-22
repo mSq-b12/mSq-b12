@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia da marca mSq Intelligence</title>
+<link rel="icon" href="icones/favicon.svg">
+<style>
+@font-face{font-family:CP;src:url(fonte/ChakraPetch-Medium.ttf);font-weight:500}
+@font-face{font-family:CP;src:url(fonte/ChakraPetch-Bold.ttf);font-weight:700}
+*{box-sizing:border-box}body{margin:0;background:#080808;color:#EDEDED;font:500 1.0625rem/1.55 CP,sans-serif}
+main{max-width:1200px;margin:auto;padding:clamp(1.25rem,5vw,4rem)}
+h1,h2,h3,p,figure,dl,dd{margin:0}h2{font-size:2rem;line-height:1.1;margin-top:5rem}h3{font-size:1.125rem}
+p{max-width:62ch;margin-top:.6rem}p,figcaption,dt{color:#A9B0A9}img{display:block;max-width:100%}
+.capa{padding:14vh 0 8vh}.capa img{width:min(820px,100%)}
+.g{display:grid;gap:1px;background:#2A2D2A;border:1px solid #2A2D2A;margin-top:1.5rem;grid-template-columns:repeat(var(--n,2),minmax(0,1fr))}
+.g>*{background:#080808;padding:clamp(1rem,3vw,2.25rem)}.g .cl{background:#EFF2EE}.g .cl *{color:#3C443C}
+.g img{margin-bottom:1rem}.g .so{margin:0}
+.cor{min-height:130px;display:flex;flex-direction:column;justify-content:flex-end}
+.res{border:2px dashed #00FF41;display:inline-block;padding:22px;margin-top:1.5rem}.res img{height:88px}
+pre{background:#101210;border:1px solid #2A2D2A;padding:1.5rem;overflow-x:auto;line-height:1.8;font-size:.9375rem}pre b{color:#00FF41}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.6rem 2rem;margin-top:1.5rem}dt{white-space:nowrap}code{font-family:ui-monospace,Consolas,monospace;font-size:.9em}
+.ic{display:flex;gap:1.5rem;align-items:flex-end;background:#3A403A;padding:1.25rem}ul{padding-left:1.2rem;max-width:62ch}li{margin:.35rem 0}.lin{display:flex;gap:2rem;align-items:flex-end;margin-top:1.5rem;flex-wrap:wrap}
+@media(max-width:700px){.g{--n:2!important}.g.um{--n:1!important}dl{grid-template-columns:1fr;gap:.1rem}dd{margin-bottom:.8rem}}
+</style>
+</head>
+<body><main>
+<h1 class="capa"><img src="logo/logo-com-frase-fundo-escuro.svg" alt="mSq Intelligence. Confira o pedido antes do pronto."></h1>
+
+<h2>A logo</h2>
+<p>Um m com um quadrado no lugar do expoente: m², a leitura de “m sq”. O quadrado é a peça que mostra se a entrega está completa.</p>
+<div class="g um"><div><img class="so" src="logo/logo-fundo-escuro.svg" alt="Logo para fundo escuro"></div><div class="cl"><img class="so" src="logo/logo-fundo-claro.svg" alt="Logo para fundo claro"></div></div>
+
+<h2>Respiro e tamanho</h2>
+<p>Deixe em volta um espaço igual a um quarto da altura da logo.</p>
+<div class="res"><img src="logo/logo-fundo-escuro.svg" alt=""></div>
+<p>Logo completa: no mínimo 120 px de largura. Com a frase, 280 px. Abaixo disso use só o símbolo. Em 16 e 32 px, use o favicon, que tem desenho próprio.</p>
+<div class="lin"><img src="simbolo/simbolo-fundo-escuro.svg" width="96" alt=""><img src="simbolo/simbolo-fundo-escuro.svg" width="48" alt=""><span class="ic"><img src="icones/aplicativo.svg" width="96" alt="Ícone de aplicativo"><img src="icones/aplicativo.svg" width="48" alt=""></span></div>
+
+<h2>Os três resultados</h2>
+<p>A forma da peça diz o resultado, então funciona também em uma cor só.</p>
+<div class="g" style="--n:3"><figure><img src="resultados/completo-fundo-escuro.svg" alt="" width="150"><h3>Completo</h3><figcaption>Peça inteira</figcaption></figure><figure><img src="resultados/incompleto-fundo-escuro.svg" alt="" width="150"><h3>Incompleto</h3><figcaption>Metade da peça</figcaption></figure><figure><img src="resultados/nao-verificado-fundo-escuro.svg" alt="" width="150"><h3>Não verificado</h3><figcaption>Peça vazada</figcaption></figure></div>
+<h3 style="margin-top:2rem">No terminal</h3>
+<pre><b>[■]</b> mSq Intelligence  verificado, completo
+<b>[/]</b> mSq Intelligence  incompleto
+<b>[ ]</b> mSq Intelligence  não verificado</pre>
+
+<h2>Componentes</h2>
+<p>A cor da peça diz o componente. O verde é só da marca principal.</p>
+<div class="g" id="comp" style="--n:3"></div>
+
+<h2>Cores e letra</h2>
+<div class="g" id="cores" style="--n:5"></div>
+<p>Letra: Chakra Petch, Bold para “mSq” e títulos, Medium para o resto. As cores prontas para código estão em <code>cores.css</code>.</p>
+
+<h2>Evite</h2>
+<ul><li>Trocar o m cortado pelo redondo ou girar o símbolo.</li><li>Usar o verde #00FF41 em fundo claro. Lá o verde é #00802A.</li><li>Usar meia peça ou peça vazada como enfeite. Elas significam resultado.</li><li>Escrever “MSQ” em maiúsculas: já é o nome de um grupo de marketing.</li></ul>
+
+<h2>Qual arquivo usar</h2>
+<dl><dt>Site ou README</dt><dd><code>logo/logo-fundo-escuro.svg</code> ou <code>-claro.svg</code></dd><dt>Onde SVG não entra</dt><dd>o mesmo nome em <code>.png</code>, fundo transparente</dd><dt>Impressão em uma cor</dt><dd><code>logo/logo-uma-cor-preto.svg</code> ou <code>-branco.svg</code></dd><dt>Aba do navegador</dt><dd><code>icones/favicon.svg</code> e <code>favicon.ico</code></dd><dt>Foto de perfil</dt><dd><code>icones/avatar-quadrado-1024.png</code></dd><dt>Perfil do GitHub</dt><dd><code>github/destaque-perfil.svg</code></dd><dt>Prévia de link do repositório</dt><dd><code>github/previa-social.png</code></dd></dl>
+</main>
+<script>
+const C=[['conhecimento','Conhecimento','#3DB8FF','#0067B8'],['criacao','Criação','#FF5CC8','#B0127A'],['orquestracao','Orquestração','#FFC01F','#855A00'],['verificacao','Verificação','#19E3D0','#00736A'],['juiz','Juiz','#FF6A3D','#BC380D'],['evolucao','Evolução','#A98BFF','#6238D8']];
+comp.innerHTML=['escuro','claro'].map(t=>C.map(([i,n,a,b])=>`<figure class="${t==='claro'?'cl':''}"><img src="componentes/${i}-fundo-${t}.svg" alt="mSq ${n}" style="height:64px"><figcaption>${t==='claro'?b:a}</figcaption></figure>`).join('')).join('');
+cores.innerHTML=[['Preto','#080808','#EDEDED'],['Branco','#EDEDED','#080808'],['Verde','#00FF41','#080808'],['Fundo claro','#EFF2EE','#080808'],['Verde no claro','#00802A','#FFFFFF']].map(([n,h,t])=>`<div class="cor" style="background:${h};color:${t}"><strong>${n}</strong>${h}</div>`).join('');
+</script>
+</body></html>

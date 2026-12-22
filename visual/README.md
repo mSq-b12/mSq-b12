@@ -8,6 +8,10 @@ Com Node.js instalado, entre em `visual` e execute `npm install` e `npm run gene
 
 `generate.cjs` usa vetores e transformações de Three.js para projetar os modelos. Motion fornece a curva de interpolação. Os quadros de geometria são interpolados por animações SVG, e os logos percorrem uma faixa contínua.
 
+## Faixa do mSq Intelligence
+
+Execute `npm run generate:intelligence` dentro de `visual`. O gerador usa a logo e a fonte Chakra Petch da pasta `../marca` e escreve a versão animada e a estática.
+
 ## Tipografia
 
 Os títulos usam Space Grotesk em contornos. No Windows, execute `./type-outlines.ps1` para reconstruir `type-outlines.json` a partir de `texts.json` e dos arquivos em `fonts`. O JSON gerado também está versionado para permitir a geração dos SVGs em outros sistemas.

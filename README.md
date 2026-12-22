@@ -39,7 +39,7 @@ Se você está construindo uma ferramenta para agentes ou procurando uma forma m
 
 ### `02.1 · mSq Intelligence`
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-intelligence-motion-estatico.svg" /><img src="./assets/project-intelligence-motion.svg" width="100%" alt="Camadas de circuitos 3D representam os componentes do mSq Intelligence." /></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-intelligence-motion-estatico.svg" /><img src="./assets/project-intelligence-motion.svg" width="100%" alt="Logo do mSq Intelligence: um m com um quadrado no lugar do expoente. Confira o pedido antes do pronto. O quadrado mostra se a entrega está completa, incompleta ou não verificada." /></picture>
 
 <br />
 

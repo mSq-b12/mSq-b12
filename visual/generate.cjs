@@ -73,31 +73,6 @@ function geometry(name,phase){
   }
   return {m,rot:[.82+Math.sin(p)*.14,-.22+Math.sin(p)*.38,-.48+Math.cos(p)*.13],scale:87,cx:754,cy:179};
  }
- if(name==='intelligence'){
-  const colors=['#319b95','#4568c4','#7959c2','#657cdb'].map(hex);
-  function box(y,c,top){
-   let x=1.22,z=.86,h=.052;
-   let v=[V(-x,y-h,-z),V(x,y-h,-z),V(x,y-h,z),V(-x,y-h,z),V(-x,y+h,-z),V(x,y+h,-z),V(x,y+h,z),V(-x,y+h,z)];
-   for(const f of [[0,1,5,4],[1,2,6,5],[2,3,7,6],[3,0,4,7]])m.poly(f.map(i=>v[i]),mix(c,hex('#29334d'),.32));
-   m.poly([v[4],v[5],v[6],v[7]],mix(c,hex('#28354f'),.36));
-   let yy=y+h+.012;
-   line([V(-x,yy,-z),V(x,yy,-z),V(x,yy,z),V(-x,yy,z),V(-x,yy,-z)],'#a9bfff');
-   for(let j=0;j<7;j++){
-    let xx=-1.02+j*.34;
-    line([V(xx,yy,-.68),V(xx,yy,-.36),V(xx+.14,yy,-.17),V(xx+.14,yy,.13)],'#91b1f6');
-    line([V(xx,yy,.68),V(xx,yy,.43),V(xx-.12,yy,.30)],'#7699d8');
-   }
-   if(top){
-    let hh=yy+.07;
-    let b=[V(-.47,yy,-.22),V(.47,yy,-.22),V(.47,yy,.30),V(-.47,yy,.30),
-           V(-.47,hh,-.22),V(.47,hh,-.22),V(.47,hh,.30),V(-.47,hh,.30)];
-    for(let f of [[0,1,5,4],[1,2,6,5],[2,3,7,6],[3,0,4,7],[4,5,6,7]])m.poly(f.map(i=>b[i]),hex('#de9e68'));
-    for(let j=0;j<5;j++)line([V(-.32+j*.16,hh+.009,-.12),V(-.32+j*.16,hh+.009,.20)],'#ffe0ab');
-   }
-  }
-  colors.forEach((c,i)=>box((i-1.5)*(.36+amount*.23),c,i===3));
-  return {m,rot:[.58+Math.sin(p)*.08,-.62+Math.sin(p)*.18,-.05],scale:78,cx:753,cy:139};
- }
  if(name==='evidence'){
   const point=(x,z,k)=>V(x,(k-1)*.30+.20*x*x+.025*z,z);
   for(let k=0;k<3;k++){
@@ -217,7 +192,6 @@ const hero=frame(1000,360,'Braian Mesquita','Faixa de metal torcida em perspecti
 saveAnimated('msq-hero',hero);
 
 const projects=[
- ['intelligence','mSq Intelligence','Conhecimento, criação e verificação','#73dfc9','02 / SISTEMAS','Em desenvolvimento'],
  ['evidence','Evidence-driven','Investigação e entrega verificável','#92a5ff','03 / ENGENHARIA','Skill e plugin'],
  ['victor','Victor Mesquita','Design esportivo e audiovisual','#ed9662','04 / EXPERIÊNCIA','Projeto colaborativo']
 ];
@@ -229,13 +203,6 @@ for(const [name,title,sub,accent,index,status] of projects){
    type(title,497,74,41,'#f4f1e9','bold')+type('Engineering',497,121,41,accent,'bold')+
    type(sub,500,184,18,'#c8d2ed')+'<path d="M500 227h390" stroke="#657397"/>'+
    type(status,500,242,13,accent)+drawObject(name);
- }else if(name==='intelligence'){
-  body=technical(1000,300,accent,index)+type('Projetos em destaque',46,28,12,accent)+
-   type(title,42,66,44,'#f4f1e9','bold')+type(sub,46,136,18,'#c8d2ed')+
-   '<path d="M46 184h406" stroke="#657397"/>'+
-   type('01 · Conhecimento',46,201,14,'#73dfc9')+type('02 · Criação',255,201,14,'#a891ff')+
-   type('03 · Agentes',46,230,14,'#92a5ff')+type('04 · Verificação',255,230,14,'#edb27f')+
-   drawObject(name);
  }else{
   body=technical(1000,300,accent,index)+type('Projetos em destaque',46,28,12,accent)+
    type(title,42,75,46,'#f4f1e9','bold')+type(sub,46,157,18,'#c8d2ed')+

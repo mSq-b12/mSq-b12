@@ -2,10 +2,12 @@
   "private": true,
   "scripts": {
     "generate": "node generate.cjs",
-    "generate:sections": "node generate-sections.cjs"
+    "generate:sections": "node generate-sections.cjs",
+    "generate:intelligence": "node generate-intelligence.mjs"
   },
   "dependencies": {
     "three": "0.186.1",
-    "motion": "14.6.0"
+    "motion": "14.6.0",
+    "opentype.js": "2.0.2"
   }
 }

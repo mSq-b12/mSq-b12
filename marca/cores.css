@@ -1,0 +1,10 @@
+:root{
+  --msq-preto:#080808; --msq-branco:#EDEDED; --msq-verde:#00FF41;
+  --msq-claro:#EFF2EE; --msq-verde-claro:#00802A;
+  --msq-conhecimento:#3DB8FF; --msq-conhecimento-claro:#0067B8;
+  --msq-criacao:#FF5CC8; --msq-criacao-claro:#B0127A;
+  --msq-orquestracao:#FFC01F; --msq-orquestracao-claro:#855A00;
+  --msq-verificacao:#19E3D0; --msq-verificacao-claro:#00736A;
+  --msq-juiz:#FF6A3D; --msq-juiz-claro:#BC380D;
+  --msq-evolucao:#A98BFF; --msq-evolucao-claro:#6238D8;
+}
