@@ -43,7 +43,7 @@ Se você está construindo uma ferramenta para agentes ou procurando uma forma m
 
 <br />
 
-**Sistema local em desenvolvimento para ampliar as capacidades do Codex.**
+**Sistema local em desenvolvimento que confere se a entrega de um agente de IA cumpre o que foi pedido.**
 
 Decisões úteis podem se perder entre sessões. O mSq Intelligence explora como registrar conhecimento com procedência, recuperar esse contexto e coordenar etapas de trabalho que possam ser verificadas.
 
