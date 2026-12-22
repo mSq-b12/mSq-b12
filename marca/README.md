@@ -9,7 +9,7 @@ Um m com um quadrado no lugar do expoente: m². O quadrado mostra o resultado de
 
 | Completo | Incompleto | Não verificado |
 | --- | --- | --- |
-| <img src="resultados/completo-fundo-claro.png" width="72" alt="Peça inteira"> | <img src="resultados/incompleto-fundo-claro.png" width="72" alt="Metade da peça"> | <img src="resultados/nao-verificado-fundo-claro.png" width="72" alt="Peça vazada"> |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="resultados/completo-fundo-escuro.svg"><img src="resultados/completo-fundo-claro.svg" width="72" alt="Peça inteira"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="resultados/incompleto-fundo-escuro.svg"><img src="resultados/incompleto-fundo-claro.svg" width="72" alt="Metade da peça"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="resultados/nao-verificado-fundo-escuro.svg"><img src="resultados/nao-verificado-fundo-claro.svg" width="72" alt="Peça vazada"></picture> |
 
 - `logo/` e `simbolo/`: fundo escuro, fundo claro e uma cor só
 - `resultados/`: os três estados
